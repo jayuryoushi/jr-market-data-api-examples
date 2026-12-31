@@ -1,0 +1,1407 @@
+called_at_utc,market,hours,direction,conviction,move_pct_1h,result_1h,move_pct_4h,result_4h,move_pct_close,result_close
+2026-10-09T08:30:43Z,Nasdaq 100,outside,up,62,0.044,right,-0.056,wrong,,
+2026-10-09T08:31:16Z,S&P 500,outside,neutral,48,0.044,right,-0.001,right,,
+2026-10-09T08:31:51Z,Gold,outside,neutral,50,-0.189,right,-0.168,right,,
+2026-10-09T08:50:08Z,S&P 500,outside,up,58,-0.061,wrong,-0.163,wrong,,
+2026-10-09T10:02:21Z,Nasdaq 100,outside,neutral,40,-0.056,right,-0.66,wrong,,
+2026-10-09T10:21:17Z,S&P 500,outside,neutral,52,0.003,right,-0.088,right,,
+2026-10-09T11:34:52Z,Nasdaq 100,outside,down,62,-0.137,right,-0.598,right,,
+2026-10-09T11:52:39Z,S&P 500,outside,up,62,-0.148,wrong,0.051,right,,
+2026-10-09T12:40:13Z,S&P 500,outside,neutral,50,0.017,right,0.214,right,,
+2026-10-09T13:32:05Z,Nasdaq 100,cash session,down,65,-0.173,right,-0.118,right,-0.021,flat
+2026-10-09T13:33:09Z,Gold,cash session,neutral,50,-0.118,right,0.073,right,0.147,right
+2026-10-09T13:46:27Z,S&P 500,cash session,down,62,0.101,wrong,0.298,wrong,0.354,wrong
+2026-10-09T14:18:53Z,S&P 500,cash session,neutral,50,0.155,right,0.268,right,0.27,right
+2026-10-09T15:20:05Z,S&P 500,cash session,up,65,0.021,flat,0.178,right,,
+2026-10-09T15:40:44Z,Nasdaq 100,cash session,neutral,58,0.054,right,0.092,right,,
+2026-10-09T16:59:42Z,S&P 500,cash session,neutral,50,0.012,right,,,,
+2026-10-09T17:02:18Z,Nasdaq 100,cash session,up,62,-0.015,flat,,,,
+2026-10-09T17:08:17Z,Nasdaq 100,cash session,down,62,0.053,wrong,,,,
+2026-10-09T20:43:34Z,Nasdaq 100,outside,neutral,55,0.044,right,0.128,right,,
+2026-10-09T20:44:41Z,Gold,outside,neutral,50,-0.135,right,-0.101,right,,
+2026-10-09T20:46:26Z,S&P 500,outside,neutral,60,-0.02,right,0.022,right,,
+2026-10-11T22:14:38Z,Nasdaq 100,outside,down,58,0.108,wrong,0.124,wrong,,
+2026-10-11T23:01:27Z,Nasdaq 100,outside,up,58,0.192,right,0.098,right,,
+2026-10-11T23:35:45Z,S&P 500,outside,up,70,-0.02,flat,0.027,flat,,
+2026-10-12T00:05:40Z,Nasdaq 100,outside,neutral,40,-0.015,right,-0.047,right,,
+2026-10-12T00:18:00Z,S&P 500,outside,neutral,60,0.056,right,0.061,right,,
+2026-10-12T02:27:54Z,Nasdaq 100,outside,up,68,0.018,flat,-0.169,wrong,,
+2026-10-12T05:43:13Z,Nasdaq 100,outside,down,62,-0.098,right,-0.186,right,,
+2026-10-12T07:40:48Z,Nasdaq 100,outside,neutral,45,-0.102,right,-0.425,wrong,,
+2026-10-12T11:28:27Z,Nasdaq 100,outside,down,60,-0.015,flat,-0.549,right,,
+2026-10-12T13:33:55Z,Nasdaq 100,cash session,down,62,-0.284,right,-0.314,right,-0.252,right
+2026-10-12T13:45:38Z,S&P 500,cash session,neutral,60,-0.164,right,-0.184,right,-0.152,right
+2026-10-12T13:46:15Z,Gold,cash session,neutral,50,-0.073,right,-0.047,right,-0.049,right
+2026-10-12T15:48:09Z,Nasdaq 100,cash session,neutral,40,-0.096,right,-0.229,right,,
+2026-10-12T16:08:00Z,Gold,cash session,down,60,0.03,flat,,,,
+2026-10-12T17:03:06Z,Nasdaq 100,cash session,down,72,-0.031,right,,,,
+2026-10-12T17:38:33Z,Gold,cash session,neutral,50,-0.006,right,,,,
+2026-10-12T20:02:26Z,Nasdaq 100,outside,down,61,-0.005,flat,-0.165,right,,
+2026-10-13T04:46:16Z,Gold,outside,down,60,-0.104,right,-0.118,right,,
+2026-10-13T04:55:32Z,S&P 500,outside,neutral,60,0.082,right,0.207,right,,
+2026-10-13T05:29:51Z,Gold,outside,neutral,50,-0.19,right,-0.259,right,,
+2026-10-13T08:31:09Z,Nasdaq 100,outside,neutral,40,0.031,right,-0.25,right,,
+2026-10-13T10:02:15Z,Nasdaq 100,outside,down,65,-0.136,right,0.175,wrong,,
+2026-10-13T11:49:18Z,S&P 500,outside,down,58,-0.043,right,-0.178,right,,
+2026-10-13T12:24:25Z,S&P 500,outside,neutral,50,-0.04,right,-0.051,right,,
+2026-10-13T13:33:23Z,Gold,cash session,neutral,50,-0.519,wrong,-0.739,wrong,-0.553,wrong
+2026-10-13T13:37:10Z,Nasdaq 100,cash session,down,75,0.264,wrong,0.189,wrong,0.419,wrong
+2026-10-13T13:46:16Z,S&P 500,cash session,neutral,60,-0.086,right,-0.115,right,-0.033,right
+2026-10-13T14:22:50Z,Gold,cash session,down,60,0.037,wrong,-0.102,right,-0.025,flat
+2026-10-13T14:45:03Z,S&P 500,cash session,down,60,-0.185,right,-0.017,flat,0.039,wrong
+2026-10-13T16:32:32Z,S&P 500,cash session,neutral,50,-0.089,right,,,,
+2026-10-13T20:29:55Z,Nasdaq 100,outside,down,62,0.088,wrong,0.147,wrong,,
+2026-10-13T20:31:59Z,S&P 500,outside,neutral,50,-0.01,right,0.07,right,,
+2026-10-13T20:35:17Z,Gold,outside,down,60,0.093,wrong,0.059,wrong,,
+2026-10-14T03:18:32Z,Nasdaq 100,outside,neutral,50,-0.047,right,-0.269,right,,
+2026-10-14T04:07:10Z,Gold,outside,neutral,50,0.162,right,-0.184,right,,
+2026-10-14T04:45:37Z,Gold,outside,down,58,-0.205,right,-0.539,right,,
+2026-10-14T05:10:50Z,Nasdaq 100,outside,down,58,-0.09,right,0.061,wrong,,
+2026-10-14T06:09:20Z,Gold,outside,neutral,50,-0.136,right,-0.319,right,,
+2026-10-14T06:40:42Z,Gold,outside,down,58,-0.153,right,-0.235,right,,
+2026-10-14T08:05:08Z,Gold,outside,neutral,50,-0.153,right,-0.114,right,,
+2026-10-14T08:18:29Z,Nasdaq 100,outside,neutral,52,-0.168,right,-0.142,right,,
+2026-10-14T08:39:15Z,Gold,outside,down,58,-0.086,right,-0.807,right,,
+2026-10-14T10:11:43Z,Nasdaq 100,outside,down,55,-0.152,right,-0.947,right,,
+2026-10-14T12:08:36Z,Gold,outside,neutral,50,-1.284,wrong,-1.559,wrong,,
+2026-10-14T12:13:39Z,Nasdaq 100,outside,neutral,50,-0.743,wrong,-1.779,wrong,,
+2026-10-14T12:30:03Z,Gold,outside,down,55,-1.516,right,-1.768,right,,
+2026-10-14T12:31:43Z,Nasdaq 100,outside,down,60,-0.301,right,-1.388,right,,
+2026-10-14T12:33:11Z,S&P 500,outside,down,70,-0.214,right,-0.918,right,,
+2026-10-14T13:33:56Z,Nasdaq 100,cash session,down,75,-0.332,right,-1.3,right,-1.313,right
+2026-10-14T13:34:52Z,Gold,cash session,down,70,-0.108,right,-0.276,right,-0.043,right
+2026-10-14T13:46:33Z,S&P 500,cash session,down,75,-0.377,right,-0.941,right,-0.743,right
+2026-10-14T20:03:07Z,Nasdaq 100,outside,down,75,-0.172,right,-0.885,right,,
+2026-10-14T20:16:13Z,S&P 500,outside,down,72,-0.006,flat,-0.309,right,,
+2026-10-14T20:17:44Z,Gold,outside,down,65,0.052,wrong,0.808,wrong,,
+2026-10-15T00:03:23Z,Gold,outside,neutral,50,0.844,wrong,0.755,wrong,,
+2026-10-15T00:26:19Z,Gold,outside,down,60,0.204,wrong,0.19,wrong,,
+2026-10-15T00:46:54Z,Gold,outside,neutral,50,-0.107,right,0.062,right,,
+2026-10-15T01:26:24Z,Gold,outside,down,60,-0.071,right,-0.066,right,,
+2026-10-15T04:46:51Z,Nasdaq 100,outside,neutral,40,-0.18,right,-0.422,right,,
+2026-10-15T05:28:37Z,Nasdaq 100,outside,down,70,-0.162,right,-0.195,right,,
+2026-10-15T08:09:56Z,Gold,outside,neutral,50,0.158,right,-0.033,right,,
+2026-10-15T09:16:13Z,Gold,outside,down,60,-0.049,right,0.117,wrong,,
+2026-10-15T11:58:18Z,Gold,outside,neutral,50,0.008,right,0.059,right,,
+2026-10-15T12:26:24Z,S&P 500,outside,neutral,50,-0.178,right,0.167,right,,
+2026-10-15T12:38:46Z,S&P 500,outside,down,62,-0.131,right,0.39,wrong,,
+2026-10-15T12:39:56Z,Gold,outside,down,60,0.023,flat,-0.213,right,,
+2026-10-15T13:13:35Z,Gold,outside,neutral,50,-0.136,right,-0.141,right,,
+2026-10-15T13:24:52Z,Gold,outside,down,60,-0.042,right,-0.134,right,,
+2026-10-15T13:31:41Z,Gold,cash session,down,60,0.112,wrong,-0.136,right,0.504,wrong
+2026-10-15T13:33:44Z,Nasdaq 100,cash session,down,78,0.183,wrong,0.91,wrong,1.347,wrong
+2026-10-15T13:34:56Z,S&P 500,cash session,down,72,0.275,wrong,0.629,wrong,0.776,wrong
+2026-10-15T14:25:17Z,Gold,cash session,neutral,50,-0.008,right,0.044,right,0.468,right
+2026-10-15T14:40:42Z,Gold,cash session,down,60,-0.28,right,-0.16,right,0.27,wrong
+2026-10-15T14:56:07Z,Gold,cash session,neutral,50,-0.22,right,-0.02,right,0.381,right
+2026-10-15T14:57:58Z,S&P 500,cash session,neutral,50,0.16,right,0.224,right,0.39,wrong
+2026-10-15T15:08:39Z,Gold,cash session,down,60,-0.122,right,0.141,wrong,,
+2026-10-15T15:16:56Z,Nasdaq 100,cash session,neutral,40,-0.213,right,0.327,right,,
+2026-10-15T15:32:52Z,Nasdaq 100,cash session,down,68,-0.129,right,0.553,wrong,,
+2026-10-15T17:05:09Z,S&P 500,cash session,down,62,0.031,wrong,,,,
+2026-10-15T17:33:43Z,S&P 500,cash session,neutral,40,-0.112,right,,,,
+2026-10-15T17:38:28Z,Gold,cash session,neutral,50,0.155,right,,,,
+2026-10-15T18:16:39Z,S&P 500,cash session,down,62,0.35,wrong,,,,
+2026-10-15T20:11:45Z,Nasdaq 100,outside,down,65,-0.179,right,-0.286,right,,
+2026-10-15T20:16:18Z,S&P 500,outside,down,58,-0.072,right,-0.083,right,,
+2026-10-15T20:22:24Z,Gold,outside,down,60,-0.035,right,-0.375,right,,
+2026-10-15T20:47:49Z,Gold,outside,neutral,50,-0.044,right,-0.387,right,,
+2026-10-16T00:02:09Z,Gold,outside,down,60,0.057,wrong,0.636,wrong,,
+2026-10-16T04:01:38Z,Nasdaq 100,outside,neutral,40,0.068,right,-0.072,right,,
+2026-10-16T04:05:34Z,Gold,outside,up,60,-0.238,wrong,-0.08,wrong,,
+2026-10-16T04:16:13Z,Gold,outside,down,60,-0.111,right,0.087,wrong,,
+2026-10-16T05:02:30Z,Nasdaq 100,outside,down,62,-0.055,right,-0.268,right,,
+2026-10-16T05:10:26Z,Gold,outside,neutral,50,0.02,right,0.421,right,,
+2026-10-16T12:25:52Z,S&P 500,outside,neutral,50,-0.039,right,-0.689,wrong,,
+2026-10-16T13:34:33Z,Nasdaq 100,cash session,down,72,-0.374,right,-1.609,right,-2.012,right
+2026-10-16T13:37:22Z,Gold,cash session,neutral,50,0.543,wrong,-0.088,right,0.073,right
+2026-10-16T13:40:43Z,S&P 500,cash session,neutral,50,0.083,right,-0.908,wrong,-1.04,wrong
+2026-10-16T13:53:24Z,S&P 500,cash session,down,65,0.074,wrong,-0.935,right,-1.03,right
+2026-10-16T14:40:34Z,Gold,cash session,up,58,-0.23,wrong,-0.681,wrong,-0.459,wrong
+2026-10-16T14:48:12Z,S&P 500,cash session,neutral,50,-0.393,wrong,-1.315,wrong,-1.16,wrong
+2026-10-16T15:03:42Z,S&P 500,cash session,down,62,-0.561,right,-1.197,right,,
+2026-10-16T15:17:05Z,Gold,cash session,neutral,45,-0.322,right,-0.367,right,,
+2026-10-16T16:04:41Z,Gold,cash session,down,58,-0.2,right,,,,
+2026-10-16T17:16:32Z,Gold,cash session,neutral,50,0.194,right,,,,
+2026-10-16T20:03:03Z,Nasdaq 100,outside,down,72,0.135,wrong,0.036,wrong,,
+2026-10-16T20:41:14Z,S&P 500,outside,neutral,50,0.007,right,-0.138,right,,
+2026-10-16T20:41:50Z,Gold,outside,neutral,50,-0.013,right,-0.169,right,,
+2026-10-16T20:52:55Z,S&P 500,outside,down,65,-0.023,flat,-0.163,right,,
+2026-10-19T13:35:49Z,Nasdaq 100,cash session,down,62,0.125,wrong,0.098,wrong,-0.074,right
+2026-10-19T13:43:16Z,Gold,cash session,neutral,50,-0.143,right,-0.179,right,-0.235,right
+2026-10-19T13:46:03Z,S&P 500,cash session,down,72,0.171,wrong,0.064,wrong,-0.012,flat
+2026-10-19T13:54:59Z,Gold,cash session,down,60,-0.107,right,-0.126,right,-0.182,right
+2026-10-19T14:20:47Z,Gold,cash session,neutral,50,-0.112,right,-0.03,right,-0.143,right
+2026-10-19T15:08:36Z,Nasdaq 100,cash session,neutral,40,0.008,right,-0.342,right,,
+2026-10-19T15:25:30Z,Nasdaq 100,cash session,down,62,-0.267,right,-0.361,right,,
+2026-10-19T17:06:56Z,Gold,cash session,down,58,0.228,wrong,,,,
+2026-10-19T17:46:16Z,Gold,cash session,neutral,50,0.008,right,,,,
+2026-10-19T20:06:29Z,S&P 500,outside,down,65,0.016,flat,0.057,wrong,,
+2026-10-19T20:42:46Z,Gold,outside,neutral,50,0.124,right,-0.008,right,,
+2026-10-19T20:51:20Z,Nasdaq 100,outside,down,72,0.083,wrong,-0.303,right,,
+2026-10-20T01:20:24Z,Gold,outside,down,60,0.45,wrong,0.446,wrong,,
+2026-10-20T01:43:35Z,Gold,outside,neutral,50,0.161,right,0.127,right,,
+2026-10-20T03:05:59Z,Gold,outside,down,60,0.025,flat,-0.235,right,,
+2026-10-20T05:50:16Z,Gold,outside,neutral,50,0.115,right,-0.183,right,,
+2026-10-20T06:23:54Z,Gold,outside,down,60,0.057,wrong,-0.318,right,,
+2026-10-20T06:47:49Z,Gold,outside,neutral,50,-0.168,right,-0.25,right,,
+2026-10-20T09:04:52Z,Gold,outside,down,60,-0.077,right,-0.006,flat,,
+2026-10-20T09:18:26Z,Gold,outside,neutral,50,-0.265,right,-0.154,right,,
+2026-10-20T13:34:33Z,Gold,cash session,neutral,50,0.712,wrong,0.016,right,0.062,right
+2026-10-20T13:36:49Z,Nasdaq 100,cash session,down,72,1.005,wrong,0.746,wrong,0.494,wrong
+2026-10-20T13:50:26Z,S&P 500,cash session,down,72,0.666,wrong,0.473,wrong,0.36,wrong
+2026-10-20T14:22:14Z,S&P 500,cash session,neutral,40,-0.078,right,-0.064,right,-0.147,right
+2026-10-20T15:14:27Z,S&P 500,cash session,down,62,0.095,wrong,0.032,wrong,,
+2026-10-20T16:03:26Z,Nasdaq 100,cash session,neutral,50,-0.049,right,,,,
+2026-10-20T16:06:38Z,S&P 500,cash session,neutral,50,-0.101,right,,,,
+2026-10-20T17:07:50Z,Gold,cash session,down,60,-0.001,flat,,,,
+2026-10-20T18:34:43Z,Gold,cash session,neutral,50,-0.074,right,,,,
+2026-10-20T20:06:20Z,Gold,outside,neutral,50,0.137,right,-0.132,right,,
+2026-10-20T20:10:22Z,Nasdaq 100,outside,neutral,50,0.535,right,0.639,wrong,,
+2026-10-20T20:11:27Z,S&P 500,outside,neutral,50,0.253,right,0.159,right,,
+2026-10-20T20:21:21Z,Nasdaq 100,outside,up,58,0.519,right,0.76,right,,
+2026-10-20T20:22:26Z,S&P 500,outside,up,60,0.269,right,0.213,right,,
+2026-10-20T20:46:19Z,Nasdaq 100,outside,neutral,40,0.329,right,0.708,wrong,,
+2026-10-20T20:47:13Z,S&P 500,outside,neutral,40,0.143,right,0.161,right,,
+2026-10-20T22:03:34Z,Nasdaq 100,outside,down,65,-0.176,right,0.076,wrong,,
+2026-10-20T22:22:59Z,Nasdaq 100,outside,up,62,-0.237,wrong,0.055,right,,
+2026-10-20T22:23:45Z,S&P 500,outside,up,60,-0.121,wrong,-0.037,wrong,,
+2026-10-20T23:03:02Z,Nasdaq 100,outside,neutral,40,-0.072,right,0.257,right,,
+2026-10-20T23:04:14Z,S&P 500,outside,down,55,-0.038,right,0.109,wrong,,
+2026-10-20T23:54:05Z,S&P 500,outside,neutral,45,0.072,right,0.058,right,,
+2026-10-21T00:12:42Z,Nasdaq 100,outside,down,62,-0.353,right,-0.195,right,,
+2026-10-21T00:38:36Z,Nasdaq 100,outside,up,62,-0.166,wrong,-0.347,wrong,,
+2026-10-21T00:58:26Z,Nasdaq 100,outside,neutral,45,0.193,right,-0.146,right,,
+2026-10-21T01:09:19Z,Nasdaq 100,outside,down,62,0.376,wrong,0.022,flat,,
+2026-10-21T01:31:29Z,Nasdaq 100,outside,neutral,45,0.032,right,-0.24,right,,
+2026-10-21T08:54:04Z,Nasdaq 100,outside,down,62,0.073,wrong,0.252,wrong,,
+2026-10-21T09:29:27Z,Nasdaq 100,outside,neutral,48,-0.116,right,0.248,right,,
+2026-10-21T13:38:17Z,Nasdaq 100,cash session,neutral,48,0.049,right,0.682,wrong,0.49,right
+2026-10-21T13:39:16Z,Gold,cash session,neutral,48,-0.093,right,-0.035,right,-0.05,right
+2026-10-21T13:42:13Z,S&P 500,cash session,neutral,45,-0.108,right,0.446,wrong,0.338,wrong
+2026-10-21T14:53:17Z,Nasdaq 100,cash session,down,62,0.378,wrong,0.297,wrong,0.24,wrong
+2026-10-21T15:32:44Z,Nasdaq 100,cash session,neutral,50,-0.002,right,0.096,right,,
+2026-10-21T15:39:01Z,S&P 500,cash session,up,60,-0.019,flat,0.037,right,,
+2026-10-21T16:31:06Z,S&P 500,cash session,neutral,45,0.194,right,,,,
+2026-10-21T16:44:20Z,Nasdaq 100,cash session,up,65,0.085,right,,,,
+2026-10-21T17:02:07Z,S&P 500,cash session,up,60,0.021,flat,,,,
+2026-10-21T17:35:18Z,Nasdaq 100,cash session,neutral,48,0.059,right,,,,
+2026-10-21T18:33:26Z,S&P 500,cash session,neutral,50,-0.151,right,,,,
+2026-10-21T19:00:44Z,Gold,cash session,down,62,0.503,wrong,,,,
+2026-10-21T22:02:07Z,Nasdaq 100,outside,neutral,48,-0.225,right,-0.538,wrong,,
+2026-10-21T22:02:48Z,S&P 500,outside,neutral,48,-0.161,right,-0.264,wrong,,
+2026-10-21T22:03:32Z,Gold,outside,neutral,50,-0.223,right,-0.644,wrong,,
+2026-10-22T00:26:58Z,Nasdaq 100,outside,down,62,-0.081,right,-0.608,right,,
+2026-10-22T05:40:12Z,Gold,outside,down,58,0.131,wrong,0.089,wrong,,
+2026-10-22T06:14:08Z,Gold,outside,neutral,45,0.028,right,-0.199,right,,
+2026-10-22T11:35:09Z,S&P 500,outside,down,62,0.079,wrong,-0.3,right,,
+2026-10-22T11:36:03Z,Gold,outside,down,72,0.181,wrong,-0.196,right,,
+2026-10-22T11:52:39Z,S&P 500,outside,neutral,48,0.027,right,-0.249,right,,
+2026-10-22T12:34:11Z,Nasdaq 100,outside,neutral,45,0.026,right,-0.85,wrong,,
+2026-10-22T12:37:39Z,S&P 500,outside,down,65,0.084,wrong,-0.282,right,,
+2026-10-22T12:51:01Z,Gold,outside,neutral,50,-0.615,wrong,-1.234,wrong,,
+2026-10-22T13:17:42Z,Nasdaq 100,outside,down,75,-0.015,flat,-0.903,right,,
+2026-10-22T13:30:23Z,Nasdaq 100,cash session,down,75,-0.414,right,-0.94,right,-1.155,right
+2026-10-22T13:33:32Z,S&P 500,cash session,neutral,50,-0.533,wrong,-0.412,wrong,-0.345,wrong
+2026-10-22T13:35:05Z,Gold,cash session,neutral,50,-0.389,right,-0.691,wrong,-1.089,wrong
+2026-10-22T13:52:10Z,Gold,cash session,down,65,0.033,wrong,-0.385,right,-0.806,right
+2026-10-22T14:18:57Z,Nasdaq 100,cash session,neutral,48,-0.545,wrong,-0.975,wrong,-1.074,wrong
+2026-10-22T14:19:40Z,S&P 500,cash session,down,62,-0.277,right,-0.299,right,-0.204,right
+2026-10-22T14:30:13Z,Nasdaq 100,cash session,down,72,-0.252,right,-0.834,right,-0.752,right
+2026-10-22T14:50:04Z,Gold,cash session,neutral,50,-0.21,right,-0.631,wrong,-0.828,wrong
+2026-10-22T15:53:00Z,S&P 500,cash session,neutral,50,-0.172,right,-0.067,right,,
+2026-10-22T15:57:45Z,Nasdaq 100,cash session,neutral,45,-0.42,right,-0.701,wrong,,
+2026-10-22T16:09:35Z,Gold,cash session,down,70,-0.253,right,,,,
+2026-10-22T16:37:30Z,S&P 500,cash session,down,65,-0.097,right,,,,
+2026-10-22T16:42:58Z,Gold,cash session,neutral,50,0.063,right,,,,
+2026-10-22T16:47:42Z,Nasdaq 100,cash session,down,72,0.047,wrong,,,,
+2026-10-22T18:22:58Z,Nasdaq 100,cash session,neutral,50,-0.279,right,,,,
+2026-10-22T18:35:18Z,Nasdaq 100,cash session,down,72,-0.064,right,,,,
+2026-10-22T20:00:32Z,Nasdaq 100,outside,down,62,-0.198,right,-0.229,right,,
+2026-10-22T20:02:12Z,Gold,outside,neutral,50,-0.053,right,-0.123,right,,
+2026-10-22T20:07:42Z,S&P 500,outside,neutral,45,-0.045,right,-0.097,right,,
+2026-10-22T20:27:37Z,Nasdaq 100,outside,neutral,50,-0.071,right,-0.198,right,,
+2026-10-23T13:35:58Z,Nasdaq 100,cash session,neutral,50,0.428,right,0.462,right,0.334,right
+2026-10-23T13:39:37Z,Gold,cash session,neutral,48,-0.746,wrong,-0.726,wrong,-0.592,wrong
+2026-10-23T13:41:36Z,S&P 500,cash session,neutral,45,0.15,right,0.11,right,0.035,right
+2026-10-23T14:37:00Z,S&P 500,cash session,down,65,0.382,wrong,0.113,wrong,-0.01,flat
+2026-10-23T14:43:41Z,S&P 500,cash session,neutral,48,0.163,right,-0.078,right,-0.16,right
+2026-10-23T15:07:00Z,S&P 500,cash session,up,65,0.061,right,-0.246,wrong,,
+2026-10-23T16:39:44Z,S&P 500,cash session,neutral,48,-0.224,right,,,,
+2026-10-23T20:06:13Z,S&P 500,outside,neutral,45,0.141,right,0.058,right,,
+2026-10-23T20:10:18Z,Gold,outside,neutral,50,0.006,right,-0.136,right,,
+2026-10-23T20:13:28Z,Nasdaq 100,outside,neutral,50,0.012,right,-0.019,right,,
+2026-10-26T13:43:27Z,Nasdaq 100,cash session,neutral,45,0.41,right,0.602,wrong,0.544,right
+2026-10-26T13:46:32Z,S&P 500,cash session,neutral,45,0.336,right,0.234,right,0.268,right
+2026-10-26T13:47:24Z,Gold,cash session,neutral,50,0.451,right,0.551,wrong,0.376,right
+2026-10-26T14:24:52Z,Nasdaq 100,cash session,up,62,0.587,right,0.512,right,0.303,right
+2026-10-26T14:32:29Z,Nasdaq 100,cash session,neutral,50,0.718,wrong,0.581,wrong,0.389,right
+2026-10-26T14:52:12Z,Nasdaq 100,cash session,up,72,-0.026,flat,0.009,flat,-0.162,wrong
+2026-10-26T15:04:50Z,S&P 500,cash session,up,65,-0.284,wrong,-0.335,wrong,,
+2026-10-26T15:10:38Z,S&P 500,cash session,neutral,50,-0.201,right,-0.281,right,,
+2026-10-26T16:45:51Z,Nasdaq 100,cash session,neutral,45,0.125,right,,,,
+2026-10-26T17:19:52Z,Nasdaq 100,cash session,up,72,-0.107,wrong,,,,
+2026-10-26T17:58:27Z,Nasdaq 100,cash session,neutral,45,-0.192,right,,,,
+2026-10-26T20:12:21Z,Nasdaq 100,outside,neutral,48,0.08,right,0.459,right,,
+2026-10-26T20:14:03Z,S&P 500,outside,neutral,45,0.01,right,0.207,right,,
+2026-10-26T20:15:56Z,Gold,outside,neutral,48,0.073,right,0.076,right,,
+2026-10-27T13:32:47Z,Gold,cash session,neutral,50,0.441,right,0.918,wrong,0.893,wrong
+2026-10-27T13:35:34Z,Nasdaq 100,cash session,neutral,48,0.103,right,0.633,wrong,0.64,wrong
+2026-10-27T13:42:35Z,S&P 500,cash session,neutral,45,-0.08,right,0.223,right,0.232,right
+2026-10-27T14:57:24Z,Nasdaq 100,cash session,up,62,0.437,right,0.338,right,0.369,right
+2026-10-27T15:47:37Z,S&P 500,cash session,up,62,-0.067,wrong,0.12,right,,
+2026-10-27T16:43:32Z,S&P 500,cash session,neutral,48,0.036,right,,,,
+2026-10-27T16:51:43Z,Nasdaq 100,cash session,neutral,50,0.049,right,,,,
+2026-10-27T18:37:44Z,Nasdaq 100,cash session,up,62,0.262,right,,,,
+2026-10-27T20:14:19Z,Nasdaq 100,outside,up,62,-0.029,flat,0.116,right,,
+2026-10-27T20:15:34Z,S&P 500,outside,neutral,48,-0.054,right,-0.007,right,,
+2026-10-27T20:16:33Z,Gold,outside,neutral,50,0.006,right,-0.004,right,,
+2026-10-27T20:47:11Z,Nasdaq 100,outside,neutral,50,0.147,right,0.16,right,,
+2026-10-28T13:36:50Z,Gold,cash session,neutral,50,-0.275,right,-0.243,right,0.591,wrong
+2026-10-28T13:44:52Z,Nasdaq 100,cash session,neutral,50,-0.116,right,-0.079,right,0.379,right
+2026-10-28T13:48:22Z,S&P 500,cash session,neutral,48,0.094,right,0.163,right,0.324,wrong
+2026-10-28T20:02:00Z,S&P 500,outside,neutral,48,-0.653,wrong,-0.712,wrong,,
+2026-10-28T20:03:02Z,Gold,outside,neutral,50,-0.201,right,-0.582,wrong,,
+2026-10-28T20:09:06Z,Nasdaq 100,outside,neutral,50,-0.82,wrong,-0.897,wrong,,
+2026-10-28T20:46:26Z,Nasdaq 100,outside,down,60,-0.063,right,0.039,wrong,,
+2026-10-28T20:58:00Z,Nasdaq 100,outside,neutral,45,0.096,right,-0.093,right,,
+2026-10-28T22:28:18Z,Nasdaq 100,outside,down,60,0.005,flat,-0.418,right,,
+2026-10-28T23:01:47Z,Nasdaq 100,outside,neutral,50,0.076,right,-0.358,right,,
+2026-10-29T02:10:39Z,Nasdaq 100,outside,down,62,0.029,flat,0.584,wrong,,
+2026-10-29T02:52:58Z,Nasdaq 100,outside,neutral,48,0.066,right,0.325,right,,
+2026-10-29T13:31:18Z,S&P 500,cash session,neutral,48,0.141,right,0.125,right,0.136,right
+2026-10-29T13:32:23Z,Gold,cash session,neutral,50,0.026,right,-0.17,right,-0.106,right
+2026-10-29T13:36:22Z,Nasdaq 100,cash session,neutral,48,0.433,right,0.14,right,0.334,right
+2026-10-29T14:00:24Z,Nasdaq 100,cash session,down,70,-0.044,right,-0.255,right,0.082,wrong
+2026-10-29T14:06:48Z,Nasdaq 100,cash session,neutral,50,-0.015,right,-0.393,right,-0.019,right
+2026-10-29T17:57:06Z,Nasdaq 100,cash session,down,65,0.084,wrong,,,,
+2026-10-29T20:00:09Z,S&P 500,outside,neutral,45,-0.575,wrong,-0.625,wrong,,
+2026-10-29T20:07:58Z,Nasdaq 100,outside,neutral,48,0.031,right,-0.176,right,,
+2026-10-29T20:09:35Z,Gold,outside,neutral,50,-0.259,right,-0.609,wrong,,
+2026-10-29T20:12:41Z,S&P 500,outside,down,60,-0.135,right,-0.132,right,,
+2026-10-29T20:47:14Z,Nasdaq 100,outside,down,65,-0.184,right,-0.855,right,,
+2026-10-29T20:49:01Z,S&P 500,outside,neutral,50,-0.157,right,-0.29,wrong,,
+2026-10-29T23:04:24Z,Nasdaq 100,outside,neutral,50,0.282,right,-0.483,wrong,,
+2026-10-30T00:21:46Z,Nasdaq 100,outside,down,72,-0.645,right,-0.278,right,,
+2026-10-30T00:46:49Z,Nasdaq 100,outside,neutral,50,-0.387,right,0.186,right,,
+2026-10-30T01:04:35Z,Nasdaq 100,outside,down,72,-0.158,right,0.381,wrong,,
+2026-10-30T02:24:06Z,Nasdaq 100,outside,neutral,50,0.13,right,0.297,right,,
+2026-10-30T10:18:44Z,Nasdaq 100,outside,down,68,-0.005,flat,-0.549,right,,
+2026-10-30T10:29:58Z,Nasdaq 100,outside,neutral,50,-0.104,right,-0.686,wrong,,
+2026-10-30T11:34:27Z,Nasdaq 100,outside,down,65,-0.103,right,-0.493,right,,
+2026-10-30T13:33:42Z,Nasdaq 100,cash session,down,75,-0.142,right,-0.908,right,-0.6,right
+2026-10-30T13:35:42Z,S&P 500,cash session,neutral,48,-0.144,right,-0.591,wrong,-0.49,wrong
+2026-10-30T13:37:20Z,Gold,cash session,neutral,50,-0.625,wrong,-1.227,wrong,-1.121,wrong
+2026-10-30T13:41:03Z,Nasdaq 100,cash session,neutral,50,0.096,right,-1.081,wrong,-0.798,wrong
+2026-10-30T13:52:12Z,Nasdaq 100,cash session,down,75,0.079,wrong,-1.228,right,-0.757,right
+2026-10-30T13:54:26Z,S&P 500,cash session,down,68,-0.153,right,-0.884,right,-0.62,right
+2026-10-30T13:59:02Z,Nasdaq 100,cash session,neutral,50,-0.138,right,-1.415,wrong,-0.926,wrong
+2026-10-30T14:11:10Z,Nasdaq 100,cash session,down,65,0.077,wrong,-1.193,right,-0.678,right
+2026-10-30T14:40:15Z,Nasdaq 100,cash session,neutral,50,-0.452,right,-1.65,wrong,-0.829,wrong
+2026-10-30T14:44:20Z,S&P 500,cash session,neutral,50,-0.288,wrong,-1.047,wrong,-0.528,wrong
+2026-10-30T15:22:13Z,Nasdaq 100,cash session,down,72,-0.474,right,-1.181,right,,
+2026-10-30T15:23:29Z,S&P 500,cash session,down,68,-0.219,right,-0.725,right,,
+2026-10-30T20:06:05Z,Nasdaq 100,outside,neutral,50,-0.051,right,0.276,right,,
+2026-10-30T20:08:41Z,Gold,outside,neutral,50,-0.269,right,-0.032,right,,
+2026-10-30T20:47:53Z,S&P 500,outside,neutral,48,0.002,right,0.071,right,,
+2026-11-02T14:41:49Z,Nasdaq 100,cash session,neutral,50,0.383,right,-0.775,wrong,-1.996,wrong
+2026-11-02T14:44:25Z,S&P 500,cash session,neutral,48,0.404,wrong,-0.065,right,-1.01,wrong
+2026-11-02T14:46:37Z,Gold,cash session,neutral,50,-0.004,right,-0.143,right,-0.36,right
+2026-11-02T15:32:43Z,S&P 500,cash session,up,72,-0.34,wrong,-1.092,wrong,-1.424,wrong
+2026-11-02T16:00:02Z,S&P 500,cash session,neutral,50,-0.124,right,-0.735,wrong,-1.15,wrong
+2026-11-02T16:24:50Z,S&P 500,cash session,down,62,-0.094,right,-0.627,right,,
+2026-11-02T17:07:38Z,S&P 500,cash session,neutral,45,-0.107,right,,,,
+2026-11-02T19:03:54Z,Nasdaq 100,cash session,down,62,0.023,flat,,,,
+2026-11-02T19:49:10Z,S&P 500,cash session,down,62,0.038,wrong,,,,
+2026-11-02T20:00:22Z,S&P 500,cash session,neutral,62,-0.419,wrong,,,,
+2026-11-02T21:01:18Z,S&P 500,outside,down,72,0.12,wrong,0.052,wrong,,
+2026-11-02T21:07:21Z,Nasdaq 100,outside,neutral,48,0.1,right,0.004,right,,
+2026-11-02T21:08:10Z,S&P 500,outside,neutral,48,0.099,right,0.005,right,,
+2026-11-02T23:03:13Z,Gold,outside,neutral,50,-0.039,right,-0.108,right,,
+2026-11-02T23:24:36Z,Nasdaq 100,outside,down,62,-0.11,right,-0.064,right,,
+2026-11-02T23:53:59Z,Nasdaq 100,outside,neutral,50,-0.087,right,-0.094,right,,
+2026-11-03T09:29:24Z,Nasdaq 100,outside,down,55,0.194,wrong,0.372,wrong,,
+2026-11-03T09:57:38Z,Nasdaq 100,outside,neutral,50,-0.021,right,0.484,right,,
+2026-11-03T10:22:44Z,Nasdaq 100,outside,down,58,-0.126,right,0.229,wrong,,
+2026-11-03T10:39:08Z,Nasdaq 100,outside,neutral,50,-0.123,right,0.18,right,,
+2026-11-03T10:51:09Z,Nasdaq 100,outside,down,55,-0.098,right,0.311,wrong,,
+2026-11-03T12:02:58Z,Nasdaq 100,outside,neutral,50,0.234,right,1.005,wrong,,
+2026-11-03T12:26:48Z,S&P 500,outside,down,55,-0.062,right,0.537,wrong,,
+2026-11-03T12:28:50Z,Nasdaq 100,outside,down,55,0.13,wrong,0.436,wrong,,
+2026-11-03T12:43:24Z,S&P 500,outside,neutral,45,0.255,right,0.401,wrong,,
+2026-11-03T13:28:14Z,Nasdaq 100,outside,neutral,45,0.05,right,0.419,right,,
+2026-11-03T13:51:13Z,Nasdaq 100,outside,down,55,-0.083,right,0.14,wrong,,
+2026-11-03T14:34:05Z,Nasdaq 100,cash session,neutral,45,0.11,right,0.504,right,0.103,right
+2026-11-03T14:36:41Z,S&P 500,cash session,neutral,45,0.083,right,0.402,wrong,0.103,right
+2026-11-03T14:39:02Z,Gold,cash session,neutral,50,-0.417,right,-0.422,right,-0.645,wrong
+2026-11-03T15:09:52Z,Nasdaq 100,cash session,down,55,0.245,wrong,0.085,wrong,-0.11,right
+2026-11-03T15:32:15Z,Nasdaq 100,cash session,neutral,45,-0.005,right,0.005,right,-0.02,right
+2026-11-03T15:45:02Z,Nasdaq 100,cash session,down,58,-0.09,right,-0.101,right,-0.136,right
+2026-11-03T16:03:59Z,Nasdaq 100,cash session,neutral,50,-0.288,right,-0.585,right,,
+2026-11-03T17:47:58Z,Nasdaq 100,cash session,down,55,0.172,wrong,,,,
+2026-11-03T18:15:05Z,Nasdaq 100,cash session,neutral,50,-0.272,right,,,,
+2026-11-03T18:26:37Z,Nasdaq 100,cash session,down,55,-0.186,right,,,,
+2026-11-03T18:40:01Z,Nasdaq 100,cash session,neutral,50,-0.256,right,,,,
+2026-11-03T19:31:04Z,Nasdaq 100,cash session,down,55,-0.03,right,,,,
+2026-11-03T21:05:07Z,Nasdaq 100,outside,down,60,0.428,wrong,-1.063,right,,
+2026-11-03T21:29:43Z,S&P 500,outside,neutral,50,0.028,right,-0.792,wrong,,
+2026-11-03T21:32:39Z,Gold,outside,neutral,50,0.09,right,0.635,wrong,,
+2026-11-03T21:35:50Z,Nasdaq 100,outside,neutral,50,0.027,right,-2.101,wrong,,
+2026-11-04T00:34:50Z,Nasdaq 100,outside,down,55,-0.934,right,-1.389,right,,
+2026-11-04T00:42:30Z,S&P 500,outside,down,70,-0.426,right,-0.706,right,,
+2026-11-04T00:54:31Z,Nasdaq 100,outside,neutral,50,-1.0,wrong,-1.0,wrong,,
+2026-11-04T00:57:42Z,S&P 500,outside,neutral,50,-0.415,wrong,-0.572,wrong,,
+2026-11-04T01:05:43Z,Nasdaq 100,outside,down,58,0.063,wrong,0.372,wrong,,
+2026-11-04T01:09:08Z,S&P 500,outside,down,75,-0.118,right,-0.157,right,,
+2026-11-04T01:16:45Z,Nasdaq 100,outside,neutral,58,-0.469,right,0.365,right,,
+2026-11-04T01:27:49Z,Nasdaq 100,outside,down,55,-0.641,right,0.591,wrong,,
+2026-11-04T04:24:00Z,Nasdaq 100,outside,neutral,45,1.627,wrong,2.56,wrong,,
+2026-11-04T04:40:52Z,Nasdaq 100,outside,down,65,1.428,wrong,2.297,wrong,,
+2026-11-04T04:50:59Z,S&P 500,outside,neutral,45,0.513,wrong,1.16,wrong,,
+2026-11-04T04:52:35Z,Nasdaq 100,outside,neutral,50,1.11,wrong,1.914,wrong,,
+2026-11-04T05:05:40Z,S&P 500,outside,down,55,0.399,wrong,0.943,wrong,,
+2026-11-04T05:20:22Z,S&P 500,outside,neutral,45,0.179,right,0.869,wrong,,
+2026-11-04T10:31:05Z,S&P 500,outside,down,60,0.103,wrong,0.177,wrong,,
+2026-11-04T10:54:18Z,S&P 500,outside,up,60,0.16,right,0.652,right,,
+2026-11-04T12:02:34Z,S&P 500,outside,neutral,50,-0.308,right,0.5,wrong,,
+2026-11-04T12:25:17Z,S&P 500,outside,down,60,-0.011,flat,0.386,wrong,,
+2026-11-04T13:41:41Z,S&P 500,outside,neutral,50,0.434,right,0.722,right,,
+2026-11-04T14:30:45Z,Gold,cash session,neutral,48,0.009,right,0.782,right,0.73,right
+2026-11-04T14:33:31Z,Nasdaq 100,cash session,neutral,50,0.968,right,0.756,right,0.28,right
+2026-11-04T14:34:45Z,S&P 500,cash session,neutral,40,0.462,right,0.675,right,0.465,right
+2026-11-04T14:44:17Z,S&P 500,cash session,up,65,-0.119,wrong,0.081,right,-0.094,wrong
+2026-11-04T14:48:07Z,Nasdaq 100,cash session,up,62,-0.698,wrong,-0.541,wrong,-1.011,wrong
+2026-11-04T15:35:24Z,Nasdaq 100,cash session,neutral,40,-0.517,right,-0.433,right,-0.615,right
+2026-11-04T15:39:53Z,S&P 500,cash session,neutral,50,-0.174,right,0.113,right,-0.049,right
+2026-11-04T17:02:49Z,S&P 500,cash session,up,62,0.143,right,,,,
+2026-11-04T19:28:30Z,Nasdaq 100,cash session,up,58,-0.181,wrong,,,,
+2026-11-04T19:35:35Z,S&P 500,cash session,down,58,0.055,wrong,,,,
+2026-11-04T19:52:08Z,S&P 500,cash session,neutral,48,-0.188,right,,,,
+2026-11-04T21:02:36Z,Nasdaq 100,outside,neutral,50,0.09,right,-0.532,right,,
+2026-11-04T21:05:09Z,S&P 500,outside,neutral,50,0.13,right,-0.086,right,,
+2026-11-04T21:07:28Z,Gold,outside,neutral,50,-0.109,right,0.759,right,,
+2026-11-05T01:31:45Z,Nasdaq 100,outside,down,60,0.299,wrong,-0.487,right,,
+2026-11-05T01:43:27Z,Nasdaq 100,outside,neutral,50,0.353,right,-0.402,right,,
+2026-11-05T09:04:53Z,Nasdaq 100,outside,down,60,0.133,wrong,-0.044,right,,
+2026-11-05T09:36:05Z,Nasdaq 100,outside,neutral,50,0.379,right,-0.035,right,,
+2026-11-05T14:31:58Z,Nasdaq 100,cash session,neutral,50,-2.836,wrong,-4.024,wrong,-4.465,wrong
+2026-11-05T14:33:22Z,S&P 500,cash session,neutral,50,-1.772,wrong,-3.466,wrong,-3.832,wrong
+2026-11-05T14:35:03Z,Gold,cash session,neutral,50,-0.669,wrong,-0.715,wrong,-0.807,wrong
+2026-11-05T14:43:02Z,Nasdaq 100,cash session,down,80,-2.198,right,-3.072,right,-3.553,right
+2026-11-05T14:44:03Z,S&P 500,cash session,down,75,-1.718,right,-2.799,right,-3.146,right
+2026-11-05T15:13:31Z,Gold,cash session,down,55,-0.456,right,-0.208,right,-0.341,right
+2026-11-05T15:28:02Z,Gold,cash session,neutral,50,0.419,right,0.113,right,0.077,right
+2026-11-05T21:02:46Z,S&P 500,outside,down,80,-0.271,right,0.202,wrong,,
+2026-11-05T21:06:46Z,Gold,outside,neutral,50,0.097,right,0.261,right,,
+2026-11-05T21:10:43Z,Nasdaq 100,outside,neutral,50,-0.366,right,0.76,right,,
+2026-11-05T21:25:52Z,Nasdaq 100,outside,down,80,0.062,wrong,0.899,wrong,,
+2026-11-05T21:38:27Z,Nasdaq 100,outside,neutral,50,-0.265,right,0.798,right,,
+2026-11-05T21:50:02Z,Nasdaq 100,outside,down,75,-0.043,right,1.075,wrong,,
+2026-11-05T23:14:59Z,Nasdaq 100,outside,neutral,50,0.758,right,1.85,wrong,,
+2026-11-05T23:20:49Z,Nasdaq 100,outside,down,75,1.508,wrong,2.32,wrong,,
+2026-11-05T23:36:20Z,Nasdaq 100,outside,neutral,50,1.533,wrong,1.548,wrong,,
+2026-11-05T23:39:27Z,S&P 500,outside,neutral,50,0.861,wrong,0.695,wrong,,
+2026-11-06T04:03:26Z,S&P 500,outside,down,60,0.089,wrong,-0.009,flat,,
+2026-11-06T06:53:35Z,S&P 500,outside,neutral,50,0.009,right,0.233,right,,
+2026-11-06T14:32:47Z,Nasdaq 100,cash session,neutral,50,-0.216,right,-0.068,right,-0.246,right
+2026-11-06T14:35:18Z,S&P 500,cash session,down,55,0.261,wrong,0.451,wrong,-0.013,flat
+2026-11-06T14:37:21Z,Gold,cash session,neutral,50,0.403,right,0.929,wrong,0.907,wrong
+2026-11-06T14:42:06Z,S&P 500,cash session,neutral,50,-0.038,right,-0.016,right,-0.391,right
+2026-11-06T15:06:48Z,S&P 500,cash session,down,58,0.012,flat,-0.001,flat,-0.44,right
+2026-11-06T15:14:31Z,S&P 500,cash session,neutral,50,-0.355,right,-0.251,right,-0.731,wrong
+2026-11-06T16:04:32Z,Nasdaq 100,cash session,up,62,0.05,right,0.031,right,,
+2026-11-06T16:16:43Z,Nasdaq 100,cash session,neutral,50,0.238,right,0.205,right,,
+2026-11-06T18:33:28Z,S&P 500,cash session,down,55,-0.113,right,,,,
+2026-11-06T19:04:46Z,S&P 500,cash session,neutral,45,-0.009,right,,,,
+2026-11-06T21:02:02Z,Nasdaq 100,outside,neutral,50,0.065,right,0.254,right,,
+2026-11-06T21:02:53Z,S&P 500,outside,neutral,50,0.03,right,0.128,right,,
+2026-11-06T21:03:31Z,Gold,outside,neutral,50,0.171,right,0.284,right,,
+2026-11-09T14:30:17Z,Nasdaq 100,cash session,neutral,50,1.717,wrong,2.051,wrong,2.326,wrong
+2026-11-09T14:31:32Z,S&P 500,cash session,neutral,48,1.022,wrong,1.411,wrong,1.517,wrong
+2026-11-09T14:32:28Z,Gold,cash session,neutral,50,-0.166,right,-0.478,right,0.357,right
+2026-11-09T14:52:30Z,Nasdaq 100,cash session,up,58,0.602,right,0.765,right,0.844,right
+2026-11-09T14:55:11Z,S&P 500,cash session,up,58,0.443,right,0.687,right,0.703,right
+2026-11-09T16:18:24Z,S&P 500,cash session,down,55,0.265,wrong,0.605,wrong,,
+2026-11-09T16:32:00Z,S&P 500,cash session,neutral,40,0.37,right,0.63,right,,
+2026-11-09T16:47:16Z,Nasdaq 100,cash session,neutral,40,0.146,right,0.743,right,,
+2026-11-09T16:50:25Z,S&P 500,cash session,up,58,0.198,right,0.406,right,,
+2026-11-09T17:47:14Z,S&P 500,cash session,neutral,40,0.128,right,,,,
+2026-11-09T19:44:46Z,Nasdaq 100,cash session,up,60,0.138,right,,,,
+2026-11-09T19:53:11Z,Nasdaq 100,cash session,neutral,50,0.195,right,,,,
+2026-11-09T21:01:46Z,Nasdaq 100,outside,neutral,50,0.238,right,0.056,right,,
+2026-11-09T21:03:22Z,S&P 500,outside,neutral,50,0.089,right,0.089,right,,
+2026-11-09T21:05:43Z,Gold,outside,neutral,50,-0.001,right,-0.199,right,,
+2026-11-09T23:01:42Z,Nasdaq 100,outside,down,62,0.088,wrong,-0.224,right,,
+2026-11-10T00:04:22Z,Nasdaq 100,outside,neutral,50,-0.248,right,-0.649,right,,
+2026-11-10T13:37:36Z,Nasdaq 100,outside,down,65,0.186,wrong,-0.606,right,,
+2026-11-10T13:44:54Z,S&P 500,outside,down,75,0.105,wrong,-0.263,right,,
+2026-11-10T14:31:42Z,Nasdaq 100,cash session,neutral,50,0.845,wrong,-0.145,right,0.577,right
+2026-11-10T14:32:50Z,S&P 500,cash session,down,75,0.304,wrong,-0.047,right,0.362,wrong
+2026-11-10T14:33:54Z,Gold,cash session,neutral,50,0.137,right,-0.589,right,-0.431,right
+2026-11-10T14:39:39Z,S&P 500,cash session,neutral,50,0.077,right,-0.129,right,0.193,right
+2026-11-10T14:57:21Z,Nasdaq 100,cash session,down,65,-0.809,right,-1.057,right,-0.436,right
+2026-11-10T15:04:26Z,Nasdaq 100,cash session,neutral,50,-0.681,wrong,-1.268,wrong,-0.648,right
+2026-11-10T15:06:24Z,Gold,cash session,down,60,-0.174,right,-0.515,right,-0.482,right
+2026-11-10T15:31:44Z,Nasdaq 100,cash session,down,65,-0.555,right,-0.71,right,-0.293,right
+2026-11-10T15:43:27Z,Nasdaq 100,cash session,neutral,50,-0.456,right,-0.42,right,0.002,right
+2026-11-10T15:52:14Z,S&P 500,cash session,down,70,-0.005,flat,0.42,wrong,0.487,wrong
+2026-11-10T15:58:49Z,Gold,cash session,neutral,50,-0.548,right,-0.333,right,-0.305,right
+2026-11-10T16:05:44Z,S&P 500,cash session,neutral,50,-0.135,right,0.079,right,,
+2026-11-10T16:23:29Z,S&P 500,cash session,down,60,-0.005,flat,0.292,wrong,,
+2026-11-10T16:57:50Z,Nasdaq 100,cash session,down,75,0.009,flat,0.75,wrong,,
+2026-11-10T17:19:56Z,Nasdaq 100,cash session,neutral,50,-0.328,right,,,,
+2026-11-10T17:35:20Z,Nasdaq 100,cash session,down,72,0.042,wrong,,,,
+2026-11-10T19:03:21Z,Nasdaq 100,cash session,neutral,50,0.065,right,,,,
+2026-11-10T19:04:09Z,S&P 500,cash session,neutral,50,0.018,right,,,,
+2026-11-10T21:00:50Z,Nasdaq 100,outside,neutral,50,0.236,right,0.665,wrong,,
+2026-11-10T21:03:26Z,S&P 500,outside,neutral,50,0.094,right,0.264,right,,
+2026-11-10T21:06:07Z,Gold,outside,neutral,50,-0.031,right,0.091,right,,
+2026-11-11T02:50:06Z,Nasdaq 100,outside,down,65,0.191,wrong,0.455,wrong,,
+2026-11-11T03:08:33Z,Nasdaq 100,outside,neutral,50,0.169,right,0.155,right,,
+2026-11-11T14:32:55Z,Nasdaq 100,cash session,neutral,50,-0.131,right,1.029,wrong,0.286,right
+2026-11-11T14:33:44Z,S&P 500,cash session,neutral,50,-0.216,right,0.545,wrong,0.215,right
+2026-11-11T14:34:56Z,Gold,cash session,neutral,50,-0.334,right,-0.66,wrong,-0.903,wrong
+2026-11-11T14:46:32Z,S&P 500,cash session,down,65,0.211,wrong,0.854,wrong,0.475,wrong
+2026-11-11T15:20:16Z,S&P 500,cash session,neutral,50,0.303,right,0.505,wrong,0.472,wrong
+2026-11-11T16:04:07Z,Nasdaq 100,cash session,up,70,0.326,right,0.093,right,,
+2026-11-11T16:34:15Z,Nasdaq 100,cash session,neutral,50,0.442,right,-0.055,right,,
+2026-11-11T16:51:08Z,Nasdaq 100,cash session,up,70,0.142,right,-0.349,wrong,,
+2026-11-11T17:30:41Z,Nasdaq 100,cash session,neutral,50,0.138,right,,,,
+2026-11-11T18:24:10Z,Nasdaq 100,cash session,up,75,-0.439,wrong,,,,
+2026-11-11T19:12:32Z,Nasdaq 100,cash session,neutral,50,-0.198,right,,,,
+2026-11-11T21:01:34Z,Nasdaq 100,outside,neutral,50,-0.167,right,-0.943,wrong,,
+2026-11-11T21:02:53Z,S&P 500,outside,neutral,50,0.051,right,-0.478,wrong,,
+2026-11-11T21:03:54Z,Gold,outside,neutral,50,0.137,right,0.174,right,,
+2026-11-11T23:31:35Z,Nasdaq 100,outside,down,60,-0.172,right,-0.176,right,,
+2026-11-11T23:54:57Z,Nasdaq 100,outside,neutral,50,-0.08,right,0.002,right,,
+2026-11-12T11:40:38Z,Nasdaq 100,outside,down,60,-0.176,right,0.3,wrong,,
+2026-11-12T12:13:02Z,Nasdaq 100,outside,neutral,50,-0.854,wrong,1.194,wrong,,
+2026-11-12T14:24:27Z,Gold,outside,down,65,-1.304,right,-0.616,right,,
+2026-11-12T14:31:27Z,Nasdaq 100,cash session,neutral,50,0.688,wrong,1.428,wrong,1.052,wrong
+2026-11-12T14:32:51Z,S&P 500,cash session,neutral,50,0.359,wrong,0.856,wrong,0.404,wrong
+2026-11-12T14:33:56Z,Gold,cash session,down,65,-0.967,right,-0.514,right,-0.67,right
+2026-11-12T14:38:26Z,Nasdaq 100,cash session,down,62,0.009,flat,0.654,wrong,0.253,wrong
+2026-11-12T14:45:37Z,Nasdaq 100,cash session,neutral,50,0.151,right,0.487,right,0.193,right
+2026-11-12T15:09:18Z,Nasdaq 100,cash session,down,65,1.25,wrong,0.72,wrong,0.571,wrong
+2026-11-12T15:12:09Z,Gold,cash session,neutral,50,0.447,right,0.574,right,0.436,right
+2026-11-12T15:50:38Z,Nasdaq 100,cash session,neutral,50,0.615,wrong,0.175,right,0.214,right
+2026-11-12T16:08:58Z,S&P 500,cash session,up,65,-0.117,wrong,-0.572,wrong,,
+2026-11-12T16:28:35Z,S&P 500,cash session,neutral,50,-0.095,right,-0.611,wrong,,
+2026-11-12T21:01:26Z,Nasdaq 100,outside,neutral,50,0.104,right,0.416,right,,
+2026-11-12T21:02:24Z,S&P 500,outside,neutral,50,0.074,right,0.235,right,,
+2026-11-12T21:03:22Z,Gold,outside,neutral,50,0.107,right,0.339,right,,
+2026-11-13T08:48:16Z,S&P 500,outside,down,60,0.154,wrong,0.293,wrong,,
+2026-11-13T09:17:11Z,S&P 500,outside,neutral,50,0.11,right,0.265,right,,
+2026-11-13T14:30:50Z,Nasdaq 100,cash session,neutral,50,-1.734,wrong,-1.33,wrong,-1.019,wrong
+2026-11-13T14:31:24Z,S&P 500,cash session,neutral,45,-1.202,wrong,-0.913,wrong,-0.628,wrong
+2026-11-13T14:32:06Z,Gold,cash session,neutral,50,-0.387,right,-0.207,right,-0.33,right
+2026-11-13T15:02:28Z,Nasdaq 100,cash session,down,65,-0.791,right,-0.07,right,0.152,wrong
+2026-11-13T15:05:45Z,S&P 500,cash session,down,65,-0.452,right,0.083,wrong,0.194,wrong
+2026-11-13T15:41:41Z,Nasdaq 100,cash session,neutral,55,0.096,right,0.8,right,0.901,right
+2026-11-13T15:52:49Z,Nasdaq 100,cash session,down,60,-0.294,right,0.344,wrong,0.629,wrong
+2026-11-13T21:01:14Z,Nasdaq 100,outside,neutral,50,-0.421,right,-0.668,right,,
+2026-11-13T21:01:49Z,S&P 500,outside,neutral,50,-0.165,right,-0.254,right,,
+2026-11-13T21:02:17Z,Gold,outside,neutral,50,0.283,right,0.213,right,,
+2026-11-13T21:06:39Z,Nasdaq 100,outside,down,72,0.159,wrong,-0.065,right,,
+2026-11-13T21:17:50Z,Nasdaq 100,outside,neutral,50,-0.167,right,-0.289,right,,
+2026-11-13T21:28:24Z,Nasdaq 100,outside,down,62,0.034,wrong,-0.023,flat,,
+2026-11-13T21:56:18Z,Nasdaq 100,outside,neutral,50,-0.192,right,-0.218,right,,
+2026-11-16T05:50:13Z,S&P 500,outside,down,62,0.029,flat,0.191,wrong,,
+2026-11-16T06:33:57Z,Nasdaq 100,outside,down,65,0.215,wrong,0.19,wrong,,
+2026-11-16T07:55:54Z,Nasdaq 100,outside,neutral,50,0.114,right,-0.074,right,,
+2026-11-16T07:57:30Z,S&P 500,outside,neutral,50,0.109,right,-0.043,right,,
+2026-11-16T12:21:47Z,S&P 500,outside,down,65,0.083,wrong,-0.367,right,,
+2026-11-16T12:23:23Z,Nasdaq 100,outside,down,65,0.14,wrong,-0.096,right,,
+2026-11-16T14:29:06Z,S&P 500,outside,neutral,50,-0.717,wrong,-1.215,wrong,,
+2026-11-16T14:30:56Z,Nasdaq 100,cash session,down,60,-0.735,right,-0.928,right,-1.04,right
+2026-11-16T14:31:27Z,S&P 500,cash session,down,65,-0.35,right,-0.988,right,-0.972,right
+2026-11-16T14:32:16Z,Gold,cash session,neutral,50,-0.203,right,-0.664,wrong,-0.592,wrong
+2026-11-16T19:59:11Z,Nasdaq 100,cash session,neutral,55,-0.407,right,,,,
+2026-11-16T21:01:19Z,Nasdaq 100,outside,neutral,50,-0.068,right,-0.042,right,,
+2026-11-16T21:01:53Z,S&P 500,outside,down,62,-0.024,flat,-0.006,flat,,
+2026-11-16T21:02:37Z,Gold,outside,neutral,50,0.1,right,0.121,right,,
+2026-11-16T21:51:58Z,S&P 500,outside,neutral,50,0.099,right,0.158,right,,
+2026-11-16T23:56:55Z,S&P 500,outside,down,60,-0.122,right,-0.088,right,,
+2026-11-17T00:33:54Z,S&P 500,outside,neutral,50,0.142,right,-0.011,right,,
+2026-11-17T13:36:53Z,Nasdaq 100,outside,down,65,-0.288,right,-1.106,right,,
+2026-11-17T14:06:01Z,Nasdaq 100,outside,neutral,50,-0.614,right,-1.405,wrong,,
+2026-11-17T14:17:24Z,Nasdaq 100,outside,down,65,-0.775,right,-1.479,right,,
+2026-11-17T14:31:23Z,Nasdaq 100,cash session,down,65,-0.638,right,-0.814,right,-0.744,right
+2026-11-17T14:32:06Z,S&P 500,cash session,neutral,45,-0.368,right,-0.653,wrong,-0.767,wrong
+2026-11-17T14:32:59Z,Gold,cash session,neutral,50,0.164,right,-0.004,right,-0.405,right
+2026-11-17T14:40:31Z,Nasdaq 100,cash session,neutral,50,-0.956,wrong,-0.964,wrong,-0.651,right
+2026-11-17T15:04:16Z,Nasdaq 100,cash session,down,70,-1.113,right,-1.088,right,-0.602,right
+2026-11-17T15:10:08Z,Nasdaq 100,cash session,neutral,50,-0.453,right,-0.626,wrong,-0.242,right
+2026-11-17T15:43:41Z,S&P 500,cash session,down,75,-0.13,right,-0.031,right,0.201,wrong
+2026-11-17T15:47:07Z,Nasdaq 100,cash session,down,75,0.38,wrong,0.638,wrong,1.095,wrong
+2026-11-17T16:15:39Z,Nasdaq 100,cash session,neutral,50,-0.154,right,-0.355,right,,
+2026-11-17T16:27:00Z,Nasdaq 100,cash session,down,55,0.538,wrong,0.132,wrong,,
+2026-11-17T17:20:33Z,Nasdaq 100,cash session,neutral,50,-0.317,right,,,,
+2026-11-17T17:22:04Z,S&P 500,cash session,neutral,50,-0.246,right,,,,
+2026-11-17T18:22:04Z,S&P 500,cash session,down,55,0.027,flat,,,,
+2026-11-17T18:27:46Z,S&P 500,cash session,neutral,50,-0.273,right,,,,
+2026-11-17T18:40:14Z,S&P 500,cash session,down,65,-0.175,right,,,,
+2026-11-17T19:19:38Z,S&P 500,cash session,neutral,50,-0.29,right,,,,
+2026-11-17T19:50:44Z,S&P 500,cash session,down,70,0.098,wrong,,,,
+2026-11-17T21:01:22Z,Gold,outside,neutral,50,0.03,right,-1.017,wrong,,
+2026-11-17T21:02:49Z,Nasdaq 100,outside,neutral,50,-0.146,right,0.932,wrong,,
+2026-11-17T21:03:29Z,S&P 500,outside,neutral,50,-0.003,right,0.547,wrong,,
+2026-11-17T23:01:30Z,Nasdaq 100,outside,down,65,0.053,wrong,-0.89,right,,
+2026-11-17T23:12:14Z,Nasdaq 100,outside,neutral,50,-0.511,right,-1.292,wrong,,
+2026-11-18T02:09:33Z,Nasdaq 100,outside,down,60,-0.039,right,-0.068,right,,
+2026-11-18T02:25:52Z,Nasdaq 100,outside,neutral,50,-0.028,right,0.087,right,,
+2026-11-18T02:47:15Z,Nasdaq 100,outside,down,60,0.264,wrong,0.342,wrong,,
+2026-11-18T03:04:43Z,Nasdaq 100,outside,neutral,50,-0.061,right,0.094,right,,
+2026-11-18T14:31:25Z,Nasdaq 100,cash session,neutral,50,-0.487,right,-0.347,right,-0.443,right
+2026-11-18T14:32:09Z,S&P 500,cash session,neutral,50,-0.529,wrong,-0.195,right,-0.576,wrong
+2026-11-18T14:32:57Z,Gold,cash session,neutral,50,-0.277,right,-0.735,right,-1.226,wrong
+2026-11-18T14:53:19Z,Nasdaq 100,cash session,down,70,-0.102,right,0.636,wrong,0.443,wrong
+2026-11-18T14:53:57Z,S&P 500,cash session,down,75,-0.427,right,0.137,wrong,-0.174,right
+2026-11-18T14:59:44Z,Nasdaq 100,cash session,neutral,50,-0.394,right,0.103,right,-0.191,right
+2026-11-18T15:01:04Z,S&P 500,cash session,neutral,50,-0.533,right,-0.314,right,-0.532,right
+2026-11-18T15:13:34Z,Gold,cash session,down,60,-0.246,right,-0.714,right,-0.837,right
+2026-11-18T15:36:16Z,S&P 500,cash session,down,65,-0.129,right,0.008,flat,0.077,wrong
+2026-11-18T16:13:30Z,Gold,cash session,neutral,50,-0.129,right,-0.559,right,,
+2026-11-18T16:47:29Z,Nasdaq 100,cash session,down,70,0.756,wrong,0.686,wrong,,
+2026-11-18T17:07:30Z,Nasdaq 100,cash session,neutral,50,0.057,right,,,,
+2026-11-18T17:09:05Z,S&P 500,cash session,neutral,50,-0.003,right,,,,
+2026-11-18T21:01:25Z,Nasdaq 100,outside,neutral,50,0.109,right,1.597,wrong,,
+2026-11-18T21:01:58Z,S&P 500,outside,neutral,50,0.08,right,0.842,wrong,,
+2026-11-18T21:02:30Z,Gold,outside,neutral,50,0.004,right,0.677,right,,
+2026-11-19T07:13:49Z,Nasdaq 100,outside,up,62,0.024,flat,0.426,right,,
+2026-11-19T07:48:00Z,Nasdaq 100,outside,neutral,50,0.034,right,0.534,right,,
+2026-11-19T14:32:31Z,Nasdaq 100,cash session,neutral,50,-1.669,wrong,-3.302,wrong,-4.176,wrong
+2026-11-19T14:33:36Z,S&P 500,cash session,down,55,-1.334,right,-2.39,right,-3.105,right
+2026-11-19T14:34:24Z,Gold,cash session,neutral,50,-0.642,wrong,-0.804,wrong,-1.436,wrong
+2026-11-19T14:42:18Z,S&P 500,cash session,neutral,50,-1.314,wrong,-2.032,wrong,-2.897,wrong
+2026-11-19T14:53:23Z,S&P 500,cash session,down,60,-1.429,right,-2.409,right,-2.97,right
+2026-11-19T15:05:09Z,S&P 500,cash session,neutral,50,-1.019,wrong,-2.408,wrong,-2.869,wrong
+2026-11-19T16:49:52Z,S&P 500,cash session,down,60,-0.947,right,-1.95,right,,
+2026-11-19T16:52:18Z,Nasdaq 100,cash session,down,65,-0.531,right,-1.605,right,,
+2026-11-19T17:03:32Z,Gold,cash session,down,65,0.175,wrong,,,,
+2026-11-19T17:36:42Z,Nasdaq 100,cash session,neutral,50,-0.591,right,,,,
+2026-11-19T17:49:05Z,Nasdaq 100,cash session,down,55,-0.634,right,,,,
+2026-11-19T17:53:50Z,Gold,cash session,neutral,50,-0.058,right,,,,
+2026-11-19T18:16:03Z,Gold,cash session,down,60,-0.034,right,,,,
+2026-11-19T19:08:26Z,Gold,cash session,neutral,50,-0.14,right,,,,
+2026-11-19T19:19:06Z,Gold,cash session,down,65,-0.105,right,,,,
+2026-11-19T21:01:09Z,Nasdaq 100,outside,neutral,50,-0.098,right,-0.465,right,,
+2026-11-19T21:01:42Z,S&P 500,outside,down,60,-0.119,right,-0.225,right,,
+2026-11-19T21:02:12Z,Gold,outside,down,65,-0.813,right,-1.78,right,,
+2026-11-19T21:25:31Z,Nasdaq 100,outside,down,65,0.1,wrong,-0.153,right,,
+2026-11-19T23:02:12Z,S&P 500,outside,neutral,50,0.045,right,-0.206,right,,
+2026-11-19T23:18:21Z,S&P 500,outside,down,60,0.026,flat,-0.336,right,,
+2026-11-19T23:48:15Z,Nasdaq 100,outside,neutral,50,-0.304,right,-0.047,right,,
+2026-11-20T00:02:15Z,Gold,outside,neutral,50,-0.505,right,-1.784,wrong,,
+2026-11-20T00:11:25Z,S&P 500,outside,neutral,50,-0.147,right,-0.327,right,,
+2026-11-20T00:55:41Z,Nasdaq 100,outside,down,65,-0.078,right,-0.017,flat,,
+2026-11-20T01:33:08Z,Gold,outside,down,60,-1.467,right,-1.93,right,,
+2026-11-20T03:02:33Z,Nasdaq 100,outside,neutral,50,0.254,right,-0.281,right,,
+2026-11-20T03:45:58Z,S&P 500,outside,down,60,-0.185,right,-0.305,right,,
+2026-11-20T04:09:44Z,S&P 500,outside,neutral,50,-0.198,right,0.029,right,,
+2026-11-20T05:10:24Z,Nasdaq 100,outside,down,62,0.143,wrong,0.021,flat,,
+2026-11-20T05:54:10Z,S&P 500,outside,down,60,-0.11,right,-0.292,right,,
+2026-11-20T06:01:59Z,Gold,outside,neutral,50,0.385,right,0.599,right,,
+2026-11-20T06:23:33Z,Gold,outside,down,60,-0.153,right,0.636,wrong,,
+2026-11-20T06:33:06Z,Nasdaq 100,outside,neutral,50,-0.306,right,-0.063,right,,
+2026-11-20T06:39:48Z,Nasdaq 100,outside,down,62,-0.082,right,0.265,wrong,,
+2026-11-20T06:57:29Z,Gold,outside,neutral,50,0.234,right,0.641,right,,
+2026-11-20T07:15:27Z,Nasdaq 100,outside,neutral,50,0.306,right,-0.337,right,,
+2026-11-20T07:35:01Z,Nasdaq 100,outside,down,62,0.571,wrong,-0.193,right,,
+2026-11-20T07:40:44Z,Gold,outside,down,60,1.128,wrong,0.959,wrong,,
+2026-11-20T07:57:37Z,Gold,outside,neutral,50,0.343,right,0.248,right,,
+2026-11-20T07:59:59Z,Nasdaq 100,outside,neutral,50,-0.122,right,-0.661,right,,
+2026-11-20T09:02:36Z,S&P 500,outside,neutral,50,-0.25,right,-0.443,right,,
+2026-11-20T09:27:35Z,Nasdaq 100,outside,down,68,0.233,wrong,-0.627,right,,
+2026-11-20T09:35:07Z,Nasdaq 100,outside,neutral,50,0.38,right,-0.858,right,,
+2026-11-20T09:52:58Z,Nasdaq 100,outside,down,62,0.5,wrong,-0.109,right,,
+2026-11-20T10:36:21Z,Nasdaq 100,outside,neutral,50,-0.599,right,-0.614,right,,
+2026-11-20T12:14:28Z,Nasdaq 100,outside,down,65,-0.197,right,-0.711,right,,
+2026-11-20T12:18:12Z,S&P 500,outside,down,65,-0.133,right,-0.566,right,,
+2026-11-20T13:08:10Z,Gold,outside,down,60,-0.317,right,-1.225,right,,
+2026-11-20T13:50:26Z,Nasdaq 100,outside,neutral,50,0.393,right,-2.335,wrong,,
+2026-11-20T13:52:18Z,Gold,outside,neutral,50,0.128,right,-1.025,wrong,,
+2026-11-20T14:08:09Z,S&P 500,outside,neutral,50,0.647,wrong,-1.558,wrong,,
+2026-11-20T14:31:03Z,S&P 500,cash session,down,65,-0.334,right,-1.741,right,-2.93,right
+2026-11-20T14:31:47Z,Gold,cash session,neutral,48,-1.155,wrong,-1.817,wrong,-1.463,wrong
+2026-11-20T14:33:19Z,Nasdaq 100,cash session,down,55,-0.92,right,-2.412,right,-4.015,right
+2026-11-20T14:38:13Z,S&P 500,cash session,neutral,50,-0.597,right,-1.539,wrong,-3.059,wrong
+2026-11-20T14:48:50Z,Nasdaq 100,cash session,neutral,50,-1.85,wrong,-2.974,wrong,-4.373,wrong
+2026-11-20T14:58:32Z,Nasdaq 100,cash session,down,55,-2.09,right,-2.758,right,-4.754,right
+2026-11-20T15:06:54Z,Nasdaq 100,cash session,neutral,50,-2.216,wrong,-2.966,wrong,-4.537,wrong
+2026-11-20T15:21:13Z,Gold,cash session,down,55,0.08,wrong,-0.721,right,-0.495,right
+2026-11-20T15:30:06Z,Nasdaq 100,cash session,down,65,-0.89,right,-2.692,right,-3.362,right
+2026-11-20T15:32:36Z,Gold,cash session,neutral,55,-0.021,right,-0.912,wrong,-0.523,right
+2026-11-20T15:56:49Z,S&P 500,cash session,down,72,-0.623,right,-1.565,right,-2.343,right
+2026-11-20T16:06:15Z,Gold,cash session,down,55,-0.075,right,-0.64,right,,
+2026-11-20T16:52:17Z,Gold,cash session,neutral,50,-0.326,right,-0.428,right,,
+2026-11-20T17:06:27Z,Gold,cash session,down,65,-0.216,right,,,,
+2026-11-20T21:01:10Z,Nasdaq 100,outside,neutral,50,0.372,right,0.852,right,,
+2026-11-20T21:01:42Z,S&P 500,outside,down,62,0.257,wrong,0.72,wrong,,
+2026-11-20T21:02:11Z,Gold,outside,neutral,50,0.316,right,0.469,right,,
+2026-11-20T21:35:13Z,S&P 500,outside,neutral,50,0.193,right,0.275,right,,
+2026-11-23T14:25:25Z,Nasdaq 100,outside,up,65,0.501,right,-0.028,flat,,
+2026-11-23T17:53:53Z,Nasdaq 100,cash session,neutral,50,-0.17,right,,,,
+2026-11-23T18:34:24Z,S&P 500,cash session,neutral,50,-0.092,right,,,,
+2026-11-23T18:50:26Z,Gold,cash session,down,65,-0.281,right,,,,
+2026-11-23T21:02:38Z,Nasdaq 100,outside,neutral,50,0.017,right,0.282,right,,
+2026-11-23T21:06:16Z,Gold,outside,down,65,-0.023,flat,0.596,wrong,,
+2026-11-23T21:16:30Z,S&P 500,outside,neutral,50,0.107,right,0.42,right,,
+2026-11-23T23:30:00Z,S&P 500,outside,down,60,0.236,wrong,0.124,wrong,,
+2026-11-23T23:57:27Z,Nasdaq 100,outside,down,65,0.444,wrong,0.287,wrong,,
+2026-11-24T00:15:27Z,Gold,outside,neutral,50,0.73,right,-0.1,right,,
+2026-11-24T00:17:20Z,S&P 500,outside,neutral,50,0.417,right,0.159,right,,
+2026-11-24T00:29:26Z,Nasdaq 100,outside,neutral,50,0.457,right,-0.118,right,,
+2026-11-24T02:25:05Z,Gold,outside,down,60,-0.598,right,-0.864,right,,
+2026-11-24T05:27:52Z,Gold,outside,neutral,50,-0.277,right,-0.384,right,,
+2026-11-24T05:38:30Z,Gold,outside,down,60,-0.691,right,-0.54,right,,
+2026-11-24T06:34:44Z,Nasdaq 100,outside,down,60,-0.211,right,-1.519,right,,
+2026-11-24T06:46:03Z,Nasdaq 100,outside,neutral,50,-0.063,right,-1.908,wrong,,
+2026-11-24T06:53:37Z,Gold,outside,neutral,60,-0.255,right,-0.219,right,,
+2026-11-24T09:16:54Z,Nasdaq 100,outside,down,60,0.021,flat,-1.538,right,,
+2026-11-24T10:05:00Z,S&P 500,outside,down,62,-0.323,right,-0.679,right,,
+2026-11-24T11:54:08Z,Nasdaq 100,outside,neutral,50,-0.207,right,-0.98,right,,
+2026-11-24T12:16:25Z,Nasdaq 100,outside,down,62,-0.77,right,-1.329,right,,
+2026-11-24T18:27:35Z,Nasdaq 100,cash session,down,60,-0.002,flat,,,,
+2026-11-24T18:29:01Z,S&P 500,cash session,down,65,0.031,wrong,,,,
+2026-11-24T18:30:30Z,Gold,cash session,down,75,-0.195,right,,,,
+2026-11-24T21:01:40Z,Nasdaq 100,outside,neutral,50,0.011,right,-0.381,right,,
+2026-11-24T21:02:18Z,S&P 500,outside,down,65,-0.003,flat,-0.21,right,,
+2026-11-24T21:03:02Z,Gold,outside,down,60,0.148,wrong,-0.077,right,,
+2026-11-24T21:51:30Z,Nasdaq 100,outside,down,60,0.208,wrong,-0.594,right,,
+2026-11-24T23:16:50Z,Nasdaq 100,outside,up,65,-0.604,wrong,-1.047,wrong,,
+2026-11-24T23:28:11Z,Nasdaq 100,outside,down,60,-0.361,right,-0.895,right,,
+2026-11-25T00:11:00Z,Nasdaq 100,outside,neutral,50,-0.052,right,-0.638,right,,
+2026-11-25T00:31:29Z,Nasdaq 100,outside,down,60,-0.031,right,-0.723,right,,
+2026-11-25T00:38:39Z,Nasdaq 100,outside,neutral,50,0.124,right,-0.661,right,,
+2026-11-25T01:44:29Z,S&P 500,outside,neutral,50,-0.218,right,-0.45,right,,
+2026-11-25T02:08:41Z,Nasdaq 100,outside,down,60,-0.325,right,-0.614,right,,
+2026-11-25T02:21:33Z,S&P 500,outside,down,60,0.103,wrong,-0.041,right,,
+2026-11-25T02:23:21Z,Gold,outside,neutral,50,-0.175,right,-1.101,wrong,,
+2026-11-25T03:03:20Z,Gold,outside,down,60,-0.086,right,-0.872,right,,
+2026-11-25T03:09:05Z,S&P 500,outside,neutral,50,0.026,right,-0.198,right,,
+2026-11-25T03:25:46Z,Nasdaq 100,outside,neutral,50,-0.013,right,-1.11,wrong,,
+2026-11-25T03:38:30Z,S&P 500,outside,down,60,-0.218,right,-0.914,right,,
+2026-11-25T03:52:21Z,S&P 500,outside,neutral,50,-0.105,right,-0.536,right,,
+2026-11-25T04:18:54Z,Nasdaq 100,outside,down,60,-0.421,right,-1.132,right,,
+2026-11-25T04:31:42Z,Nasdaq 100,outside,neutral,50,-0.464,right,-0.572,right,,
+2026-11-25T04:43:00Z,S&P 500,outside,down,60,-0.172,right,0.034,wrong,,
+2026-11-25T04:51:03Z,Nasdaq 100,outside,down,60,-0.122,right,-0.454,right,,
+2026-11-25T06:30:23Z,Nasdaq 100,outside,neutral,50,-0.654,right,-1.184,wrong,,
+2026-11-25T06:45:44Z,Nasdaq 100,outside,down,60,-0.849,right,-1.008,right,,
+2026-11-25T06:46:17Z,S&P 500,outside,neutral,50,-0.419,right,-0.617,right,,
+2026-11-25T07:21:37Z,S&P 500,outside,down,60,0.144,wrong,-0.453,right,,
+2026-11-25T08:37:52Z,S&P 500,outside,neutral,50,-0.606,right,-1.118,wrong,,
+2026-11-25T08:47:26Z,Nasdaq 100,outside,neutral,50,-1.032,right,-1.365,wrong,,
+2026-11-25T08:58:47Z,Nasdaq 100,outside,down,60,-0.607,right,-1.185,right,,
+2026-11-25T09:16:51Z,Nasdaq 100,outside,neutral,50,-0.403,right,-0.827,right,,
+2026-11-25T09:31:13Z,S&P 500,outside,down,65,-0.182,right,-0.687,right,,
+2026-11-25T09:41:45Z,Nasdaq 100,outside,down,70,-0.133,right,-0.753,right,,
+2026-11-25T11:24:05Z,Nasdaq 100,outside,neutral,50,-0.549,right,-1.804,wrong,,
+2026-11-25T11:35:16Z,Nasdaq 100,outside,down,75,-0.123,right,-1.151,right,,
+2026-11-25T14:31:56Z,Nasdaq 100,cash session,down,75,-0.359,right,2.332,wrong,3.247,wrong
+2026-11-25T14:33:13Z,S&P 500,cash session,down,65,-0.253,right,1.731,wrong,2.219,wrong
+2026-11-25T14:34:27Z,Gold,cash session,down,60,-0.475,right,1.963,wrong,3.247,wrong
+2026-11-25T17:07:57Z,S&P 500,cash session,neutral,60,0.937,wrong,,,,
+2026-11-25T17:10:11Z,Gold,cash session,neutral,60,1.196,wrong,,,,
+2026-11-25T17:17:15Z,Gold,cash session,down,60,1.11,wrong,,,,
+2026-11-25T17:19:52Z,S&P 500,cash session,down,65,0.694,wrong,,,,
+2026-11-25T18:04:35Z,Nasdaq 100,cash session,neutral,50,1.206,wrong,,,,
+2026-11-25T19:03:07Z,S&P 500,cash session,up,65,-0.017,flat,,,,
+2026-11-25T19:10:02Z,S&P 500,cash session,down,65,-0.166,right,,,,
+2026-11-25T21:01:07Z,Gold,outside,neutral,50,0.401,right,-0.605,right,,
+2026-11-25T21:02:41Z,Nasdaq 100,outside,neutral,50,-0.418,right,0.522,right,,
+2026-11-25T21:03:15Z,S&P 500,outside,down,65,-0.238,right,0.436,wrong,,
+2026-11-25T23:12:30Z,Nasdaq 100,outside,down,60,0.273,wrong,0.857,wrong,,
+2026-11-25T23:14:15Z,Gold,outside,down,60,0.172,wrong,0.304,wrong,,
+2026-11-25T23:42:51Z,Nasdaq 100,outside,neutral,50,0.236,right,0.691,right,,
+2026-11-25T23:53:44Z,Nasdaq 100,outside,down,65,0.443,wrong,0.842,wrong,,
+2026-11-25T23:57:51Z,S&P 500,outside,neutral,50,0.217,right,0.307,right,,
+2026-11-26T00:19:55Z,S&P 500,outside,down,60,0.218,wrong,0.292,wrong,,
+2026-11-26T00:20:36Z,Gold,outside,neutral,50,-0.074,right,0.116,right,,
+2026-11-26T01:38:27Z,S&P 500,outside,neutral,50,0.077,right,0.217,right,,
+2026-11-26T04:25:37Z,S&P 500,outside,down,60,-0.005,flat,-0.385,right,,
+2026-11-27T05:08:13Z,Nasdaq 100,outside,neutral,50,0.219,right,0.241,right,,
+2026-11-27T05:08:51Z,S&P 500,outside,neutral,50,-0.088,right,0.188,right,,
+2026-11-27T05:09:42Z,Gold,outside,up,60,0.084,right,1.24,right,,
+2026-11-27T05:31:22Z,Gold,outside,neutral,50,-0.233,right,0.476,right,,
+2026-11-27T06:29:08Z,Gold,outside,up,60,0.218,right,0.609,right,,
+2026-11-27T06:46:18Z,Gold,outside,neutral,50,0.105,right,0.688,right,,
+2026-11-27T07:02:18Z,Gold,outside,down,60,0.182,wrong,0.537,wrong,,
+2026-11-27T07:15:44Z,Nasdaq 100,outside,down,60,0.144,wrong,0.058,wrong,,
+2026-11-27T07:41:43Z,Gold,outside,neutral,50,0.51,right,0.455,right,,
+2026-11-27T08:22:20Z,Nasdaq 100,outside,neutral,50,0.129,right,-0.424,right,,
+2026-11-27T08:22:50Z,S&P 500,outside,down,60,0.142,wrong,-0.153,right,,
+2026-11-27T09:48:54Z,S&P 500,outside,neutral,50,0.125,right,-0.187,right,,
+2026-11-27T11:38:02Z,Nasdaq 100,outside,down,60,-0.133,right,-0.501,right,,
+2026-11-27T11:47:22Z,Gold,outside,down,60,0.012,flat,-1.088,right,,
+2026-11-27T12:49:42Z,Gold,outside,neutral,50,-0.525,right,-0.994,right,,
+2026-11-27T14:30:54Z,Nasdaq 100,cash session,down,60,-0.399,right,0.807,wrong,0.988,wrong
+2026-11-27T14:31:27Z,S&P 500,cash session,neutral,50,-0.245,right,0.374,right,0.618,right
+2026-11-27T14:32:06Z,Gold,cash session,down,55,-0.169,right,0.175,wrong,0.626,wrong
+2026-11-27T14:42:49Z,S&P 500,cash session,down,60,0.511,wrong,0.873,wrong,1.128,wrong
+2026-11-27T14:43:27Z,Gold,cash session,neutral,55,-0.111,right,0.224,right,0.634,right
+2026-11-27T14:49:17Z,S&P 500,cash session,neutral,60,0.567,right,0.816,wrong,1.063,wrong
+2026-11-27T15:01:21Z,S&P 500,cash session,down,65,0.67,wrong,0.984,wrong,1.233,wrong
+2026-11-27T15:06:04Z,Gold,cash session,down,58,-0.279,right,0.299,wrong,0.695,wrong
+2026-11-27T15:15:38Z,Nasdaq 100,cash session,neutral,50,0.53,right,1.331,wrong,1.494,wrong
+2026-11-27T15:18:22Z,S&P 500,cash session,neutral,50,0.249,right,0.744,wrong,0.915,wrong
+2026-11-27T16:16:26Z,Nasdaq 100,cash session,up,60,0.414,right,0.856,right,,
+2026-11-27T16:26:52Z,S&P 500,cash session,up,60,0.217,right,0.506,right,,
+2026-11-27T16:28:31Z,Nasdaq 100,cash session,neutral,50,0.266,right,0.764,right,,
+2026-11-27T16:47:14Z,S&P 500,cash session,neutral,50,-0.131,right,0.4,right,,
+2026-11-27T18:00:55Z,S&P 500,cash session,up,60,-0.001,flat,,,,
+2026-11-27T18:03:31Z,Gold,cash session,up,58,-0.248,wrong,,,,
+2026-11-27T18:12:29Z,S&P 500,cash session,neutral,50,-0.039,right,,,,
+2026-11-27T18:15:10Z,Nasdaq 100,cash session,up,60,-0.107,wrong,,,,
+2026-11-27T18:38:06Z,Nasdaq 100,cash session,neutral,50,0.081,right,,,,
+2026-11-27T19:41:28Z,Gold,cash session,down,58,0.144,wrong,,,,
+2026-11-27T19:47:49Z,Gold,cash session,up,58,0.089,right,,,,
+2026-11-27T21:01:15Z,Nasdaq 100,outside,neutral,50,-0.013,right,-0.219,right,,
+2026-11-27T21:01:58Z,S&P 500,outside,neutral,50,-0.072,right,-0.198,right,,
+2026-11-27T21:02:45Z,Gold,outside,neutral,50,-0.004,right,0.154,right,,
+2026-11-30T05:24:20Z,Gold,outside,down,60,-0.05,right,-0.214,right,,
+2026-11-30T14:31:09Z,Nasdaq 100,cash session,neutral,50,-0.217,right,0.603,right,0.273,right
+2026-11-30T14:31:53Z,S&P 500,cash session,neutral,50,-0.439,right,0.104,right,-0.168,right
+2026-11-30T14:32:32Z,Gold,cash session,down,60,0.544,wrong,0.544,wrong,0.232,wrong
+2026-11-30T15:33:12Z,S&P 500,cash session,down,60,0.236,wrong,0.58,wrong,0.367,wrong
+2026-11-30T15:39:03Z,S&P 500,cash session,neutral,50,-0.055,right,0.259,right,0.093,right
+2026-11-30T17:37:52Z,Nasdaq 100,cash session,up,60,0.128,right,,,,
+2026-11-30T17:54:17Z,Nasdaq 100,cash session,neutral,50,-0.146,right,,,,
+2026-11-30T21:01:19Z,Nasdaq 100,outside,neutral,50,0.191,right,0.224,right,,
+2026-11-30T21:01:59Z,S&P 500,outside,neutral,50,0.146,right,0.121,right,,
+2026-11-30T21:02:30Z,Gold,outside,down,60,0.068,wrong,-0.398,right,,
+2026-12-01T04:05:18Z,Gold,outside,neutral,50,0.078,right,-0.056,right,,
+2026-12-01T11:41:35Z,Nasdaq 100,outside,up,62,-0.216,wrong,-0.252,wrong,,
+2026-12-01T11:59:26Z,Nasdaq 100,outside,neutral,50,-0.115,right,0.397,right,,
+2026-12-01T14:31:13Z,Nasdaq 100,cash session,down,58,0.215,wrong,1.04,wrong,1.376,wrong
+2026-12-01T14:32:01Z,S&P 500,cash session,neutral,50,0.043,right,0.347,right,0.471,right
+2026-12-01T14:32:46Z,Gold,cash session,neutral,58,-0.458,right,-0.775,wrong,-0.497,right
+2026-12-01T14:37:39Z,Nasdaq 100,cash session,neutral,50,0.433,right,1.04,wrong,1.353,wrong
+2026-12-01T14:54:19Z,S&P 500,cash session,up,65,0.098,right,0.234,right,0.263,right
+2026-12-01T15:03:06Z,S&P 500,cash session,down,65,0.254,wrong,0.379,wrong,0.367,wrong
+2026-12-01T15:05:46Z,Gold,cash session,down,55,-0.876,right,-0.585,right,-0.563,right
+2026-12-01T15:13:31Z,Nasdaq 100,cash session,down,55,0.688,wrong,0.872,wrong,1.074,wrong
+2026-12-01T15:19:44Z,Nasdaq 100,cash session,neutral,50,0.752,wrong,1.161,wrong,1.279,wrong
+2026-12-01T15:32:46Z,Nasdaq 100,cash session,down,55,0.438,wrong,0.749,wrong,0.844,wrong
+2026-12-01T15:33:34Z,S&P 500,cash session,neutral,50,0.234,right,0.31,right,0.364,right
+2026-12-01T15:43:58Z,Nasdaq 100,cash session,neutral,50,0.276,right,0.646,wrong,0.723,wrong
+2026-12-01T15:45:48Z,S&P 500,cash session,up,65,-0.022,flat,0.12,right,0.149,right
+2026-12-01T15:57:24Z,S&P 500,cash session,down,58,-0.084,right,-0.053,right,-0.048,right
+2026-12-01T16:07:51Z,Nasdaq 100,cash session,up,65,-0.108,wrong,0.261,right,,
+2026-12-01T16:08:30Z,S&P 500,cash session,up,65,-0.144,wrong,0.029,flat,,
+2026-12-01T16:21:39Z,Nasdaq 100,cash session,neutral,50,0.027,right,0.532,right,,
+2026-12-01T16:38:36Z,Nasdaq 100,cash session,up,65,0.238,right,0.746,right,,
+2026-12-01T17:01:43Z,Nasdaq 100,cash session,neutral,50,0.097,right,,,,
+2026-12-01T17:08:04Z,Nasdaq 100,cash session,up,60,0.166,right,,,,
+2026-12-01T18:01:58Z,Nasdaq 100,cash session,neutral,50,0.175,right,,,,
+2026-12-01T18:37:59Z,Gold,cash session,neutral,55,0.245,right,,,,
+2026-12-01T18:56:11Z,Nasdaq 100,cash session,up,60,0.279,right,,,,
+2026-12-01T19:02:21Z,Gold,cash session,down,58,0.206,wrong,,,,
+2026-12-01T21:01:21Z,Nasdaq 100,outside,neutral,50,-0.209,right,-0.227,right,,
+2026-12-01T21:02:02Z,S&P 500,outside,up,65,-0.067,wrong,-0.132,wrong,,
+2026-12-01T21:02:33Z,Gold,outside,neutral,50,-0.145,right,-0.738,wrong,,
+2026-12-01T21:32:27Z,S&P 500,outside,neutral,50,-0.13,right,-0.157,right,,
+2026-12-02T05:52:40Z,Gold,outside,down,60,0.438,wrong,0.713,wrong,,
+2026-12-02T06:46:56Z,Gold,outside,up,60,-0.026,flat,0.469,right,,
+2026-12-02T07:04:59Z,Gold,outside,down,60,0.356,wrong,0.598,wrong,,
+2026-12-02T08:08:44Z,Gold,outside,neutral,50,0.267,right,0.529,right,,
+2026-12-02T13:47:29Z,Nasdaq 100,outside,up,60,-0.33,wrong,-0.031,wrong,,
+2026-12-02T14:08:17Z,Nasdaq 100,outside,down,60,-0.115,right,0.159,wrong,,
+2026-12-02T14:12:03Z,Gold,outside,down,60,0.012,flat,0.108,wrong,,
+2026-12-02T14:30:38Z,Nasdaq 100,cash session,down,75,-0.608,right,0.122,wrong,-0.122,right
+2026-12-02T14:31:43Z,S&P 500,cash session,neutral,50,-0.177,right,0.158,right,0.0,right
+2026-12-02T14:32:39Z,Gold,cash session,down,60,-0.221,right,0.199,wrong,0.423,wrong
+2026-12-02T15:05:35Z,Gold,cash session,neutral,50,-0.146,right,0.122,right,0.259,right
+2026-12-02T15:19:10Z,Gold,cash session,down,60,-0.059,right,0.418,wrong,0.412,wrong
+2026-12-02T15:24:14Z,S&P 500,cash session,down,60,-0.001,flat,0.321,wrong,0.126,wrong
+2026-12-02T16:04:17Z,S&P 500,cash session,neutral,50,-0.052,right,0.195,right,,
+2026-12-02T17:44:03Z,Gold,cash session,neutral,50,0.141,right,,,,
+2026-12-02T19:03:44Z,Gold,cash session,down,60,0.163,wrong,,,,
+2026-12-02T21:01:23Z,Nasdaq 100,outside,neutral,50,-0.09,right,-0.4,wrong,,
+2026-12-02T21:02:10Z,S&P 500,outside,neutral,50,-0.102,right,-0.337,wrong,,
+2026-12-02T21:02:59Z,Gold,outside,neutral,50,-0.034,right,-0.572,right,,
+2026-12-02T23:13:11Z,Nasdaq 100,outside,down,60,-0.193,right,0.795,wrong,,
+2026-12-02T23:53:37Z,Nasdaq 100,outside,neutral,50,0.281,right,1.286,wrong,,
+2026-12-03T01:04:07Z,Nasdaq 100,outside,down,60,0.68,wrong,0.874,wrong,,
+2026-12-03T01:08:56Z,Gold,outside,down,60,0.349,wrong,0.04,wrong,,
+2026-12-03T01:39:34Z,Nasdaq 100,outside,neutral,50,0.195,right,0.418,right,,
+2026-12-03T02:07:09Z,Gold,outside,neutral,50,0.064,right,-0.481,right,,
+2026-12-03T02:19:07Z,Gold,outside,down,60,0.059,wrong,-0.015,flat,,
+2026-12-03T06:38:34Z,Gold,outside,neutral,50,-0.121,right,1.448,wrong,,
+2026-12-03T09:25:29Z,Gold,outside,down,60,1.665,wrong,3.006,wrong,,
+2026-12-03T09:45:07Z,S&P 500,outside,down,60,-0.209,right,-0.453,right,,
+2026-12-03T09:56:39Z,Gold,outside,neutral,50,1.275,wrong,1.836,wrong,,
+2026-12-03T10:42:58Z,Gold,outside,up,60,0.068,right,0.967,right,,
+2026-12-03T10:55:21Z,Gold,outside,neutral,50,0.049,right,0.657,right,,
+2026-12-03T11:17:55Z,Gold,outside,up,60,-0.266,wrong,0.517,right,,
+2026-12-03T11:32:50Z,Gold,outside,neutral,50,0.432,right,0.614,right,,
+2026-12-03T11:34:27Z,Nasdaq 100,outside,down,60,-0.334,right,1.54,wrong,,
+2026-12-03T11:55:18Z,Gold,outside,down,60,0.515,wrong,0.354,wrong,,
+2026-12-03T13:05:07Z,Gold,outside,up,60,-0.387,wrong,-0.567,wrong,,
+2026-12-03T13:31:59Z,S&P 500,outside,neutral,50,0.183,right,0.97,wrong,,
+2026-12-03T13:40:37Z,Gold,outside,neutral,50,0.035,right,-0.539,right,,
+2026-12-03T13:42:15Z,Nasdaq 100,outside,neutral,50,0.856,wrong,1.858,wrong,,
+2026-12-03T14:03:35Z,Gold,outside,down,60,0.53,wrong,0.132,wrong,,
+2026-12-03T14:30:14Z,Nasdaq 100,cash session,neutral,50,0.787,wrong,1.242,wrong,1.305,wrong
+2026-12-03T14:31:13Z,S&P 500,cash session,neutral,50,0.305,right,0.656,wrong,0.713,wrong
+2026-12-03T14:31:59Z,Gold,cash session,down,60,0.201,wrong,0.028,flat,-0.207,right
+2026-12-03T14:43:13Z,S&P 500,cash session,down,60,0.127,wrong,0.4,wrong,0.584,wrong
+2026-12-03T14:57:21Z,S&P 500,cash session,neutral,50,0.041,right,0.311,right,0.39,right
+2026-12-03T15:26:22Z,Gold,cash session,neutral,50,-0.097,right,0.1,right,-0.387,right
+2026-12-03T15:35:42Z,Nasdaq 100,cash session,up,60,0.484,right,0.138,right,0.396,right
+2026-12-03T15:44:21Z,Gold,cash session,down,65,-0.588,right,-0.065,right,-0.604,right
+2026-12-03T16:10:53Z,S&P 500,cash session,up,62,0.126,right,-0.059,wrong,,
+2026-12-03T16:39:59Z,Nasdaq 100,cash session,neutral,50,0.078,right,-0.175,right,,
+2026-12-03T17:04:53Z,Nasdaq 100,cash session,up,60,0.016,flat,,,,
+2026-12-03T18:17:13Z,Nasdaq 100,cash session,neutral,50,-0.288,right,,,,
+2026-12-03T18:19:44Z,S&P 500,cash session,down,58,0.021,flat,,,,
+2026-12-03T18:45:13Z,Gold,cash session,up,58,0.217,right,,,,
+2026-12-03T19:20:04Z,Gold,cash session,down,58,-0.063,right,,,,
+2026-12-03T19:50:09Z,Nasdaq 100,cash session,up,60,0.093,right,,,,
+2026-12-03T21:01:20Z,Nasdaq 100,outside,neutral,50,-0.043,right,0.188,right,,
+2026-12-03T21:02:06Z,S&P 500,outside,neutral,50,-0.091,right,-0.083,right,,
+2026-12-03T21:02:46Z,Gold,outside,neutral,50,-0.196,right,0.215,right,,
+2026-12-04T01:06:46Z,Gold,outside,down,60,-0.548,right,-2.09,right,,
+2026-12-04T03:17:45Z,Nasdaq 100,outside,down,60,-0.053,right,-0.389,right,,
+2026-12-04T03:22:36Z,S&P 500,outside,down,65,0.08,wrong,-0.08,right,,
+2026-12-04T06:26:02Z,Nasdaq 100,outside,neutral,50,0.072,right,0.555,right,,
+2026-12-04T06:46:33Z,Nasdaq 100,outside,down,60,-0.276,right,0.22,wrong,,
+2026-12-04T07:23:10Z,Nasdaq 100,outside,neutral,50,0.024,right,0.61,right,,
+2026-12-04T08:11:14Z,Nasdaq 100,outside,down,65,0.089,wrong,0.537,wrong,,
+2026-12-04T10:11:55Z,S&P 500,outside,neutral,50,0.207,right,0.407,right,,
+2026-12-04T10:54:41Z,Nasdaq 100,outside,neutral,50,0.168,right,-0.028,right,,
+2026-12-04T11:14:45Z,Nasdaq 100,outside,down,60,0.166,wrong,-0.694,right,,
+2026-12-04T12:11:47Z,Nasdaq 100,outside,neutral,50,-0.053,right,-0.727,right,,
+2026-12-04T13:33:37Z,Gold,outside,up,60,0.951,right,2.099,right,,
+2026-12-04T13:39:34Z,Gold,outside,down,60,0.559,wrong,1.53,wrong,,
+2026-12-04T13:48:26Z,S&P 500,outside,up,62,-0.609,wrong,-0.914,wrong,,
+2026-12-04T13:49:07Z,Gold,outside,up,60,0.387,right,1.462,right,,
+2026-12-04T14:01:57Z,S&P 500,outside,neutral,50,-0.414,wrong,-0.805,wrong,,
+2026-12-04T14:12:02Z,Nasdaq 100,outside,down,60,-0.872,right,-0.927,right,,
+2026-12-04T14:20:10Z,Gold,outside,neutral,60,0.246,right,1.178,wrong,,
+2026-12-04T14:24:07Z,S&P 500,outside,down,62,-0.576,right,-0.721,right,,
+2026-12-04T14:29:08Z,Nasdaq 100,outside,neutral,50,-0.949,wrong,-0.739,right,,
+2026-12-04T14:32:01Z,Nasdaq 100,cash session,down,60,-0.977,right,-0.778,right,-1.113,right
+2026-12-04T14:32:51Z,S&P 500,cash session,neutral,50,-0.578,wrong,-0.742,wrong,-0.896,wrong
+2026-12-04T14:34:08Z,Gold,cash session,neutral,60,-0.369,right,0.935,wrong,1.63,wrong
+2026-12-04T14:41:11Z,S&P 500,cash session,down,60,-0.443,right,-0.624,right,-0.748,right
+2026-12-04T14:42:56Z,Nasdaq 100,cash session,neutral,50,-0.758,right,-0.766,right,-1.045,wrong
+2026-12-04T14:55:38Z,Nasdaq 100,cash session,down,60,-0.522,right,-0.6,right,-0.795,right
+2026-12-04T14:56:35Z,Gold,cash session,up,60,0.158,right,0.946,right,1.482,right
+2026-12-04T15:27:12Z,Gold,cash session,down,65,1.105,wrong,1.976,wrong,1.909,wrong
+2026-12-04T15:40:00Z,Gold,cash session,up,60,0.605,right,1.43,right,1.548,right
+2026-12-04T16:21:13Z,S&P 500,cash session,neutral,50,0.006,right,-0.41,wrong,,
+2026-12-04T16:51:52Z,Gold,cash session,down,60,0.02,flat,0.58,wrong,,
+2026-12-04T16:57:32Z,Gold,cash session,up,60,-0.122,wrong,0.496,right,,
+2026-12-04T17:24:16Z,Gold,cash session,down,60,-0.462,right,,,,
+2026-12-04T17:38:26Z,S&P 500,cash session,down,75,-0.144,right,,,,
+2026-12-04T17:39:14Z,Gold,cash session,up,60,-0.06,wrong,,,,
+2026-12-04T18:02:51Z,Nasdaq 100,cash session,neutral,50,0.117,right,,,,
+2026-12-04T18:15:58Z,Nasdaq 100,cash session,down,75,0.407,wrong,,,,
+2026-12-04T19:42:29Z,Nasdaq 100,cash session,neutral,55,-0.646,right,,,,
+2026-12-04T19:53:57Z,Nasdaq 100,cash session,down,60,-0.302,right,,,,
+2026-12-04T21:00:04Z,Gold,outside,up,60,0.257,right,0.059,right,,
+2026-12-04T21:01:44Z,Nasdaq 100,outside,down,60,0.073,wrong,-0.963,right,,
+2026-12-04T21:02:27Z,S&P 500,outside,down,65,-0.008,flat,-0.692,right,,
+2026-12-04T21:06:15Z,Gold,outside,down,60,0.39,wrong,0.223,wrong,,
+2026-12-04T21:34:30Z,Gold,outside,up,60,0.228,right,0.149,right,,
+2026-12-06T23:14:58Z,Nasdaq 100,outside,neutral,50,0.15,right,-0.728,wrong,,
+2026-12-06T23:16:02Z,S&P 500,outside,neutral,50,0.092,right,-0.285,right,,
+2026-12-06T23:17:45Z,Gold,outside,neutral,50,0.177,right,-0.92,wrong,,
+2026-12-07T01:48:02Z,Gold,outside,down,60,0.291,wrong,-0.02,flat,,
+2026-12-07T03:07:49Z,Gold,outside,neutral,60,-0.203,right,-0.293,right,,
+2026-12-07T05:23:57Z,Nasdaq 100,outside,down,60,-0.182,right,0.683,wrong,,
+2026-12-07T06:11:45Z,Nasdaq 100,outside,neutral,50,0.251,right,0.292,right,,
+2026-12-07T12:27:28Z,Nasdaq 100,outside,down,60,-0.208,right,-0.883,right,,
+2026-12-07T13:05:50Z,Gold,outside,down,60,-0.121,right,-0.009,flat,,
+2026-12-07T14:32:23Z,Nasdaq 100,cash session,down,65,0.659,wrong,0.243,wrong,0.25,wrong
+2026-12-07T14:33:20Z,S&P 500,cash session,down,58,0.037,wrong,-0.31,right,-0.315,right
+2026-12-07T14:34:05Z,Gold,cash session,down,60,0.424,wrong,0.084,wrong,0.552,wrong
+2026-12-07T14:53:39Z,Gold,cash session,neutral,60,-0.454,right,-0.422,right,0.102,right
+2026-12-07T14:59:57Z,S&P 500,cash session,neutral,50,-0.182,right,-0.505,wrong,-0.335,right
+2026-12-07T15:22:57Z,Gold,cash session,down,60,-0.33,right,-0.272,right,0.256,wrong
+2026-12-07T15:30:22Z,S&P 500,cash session,down,62,-0.451,right,-0.553,right,-0.346,right
+2026-12-07T18:36:33Z,Gold,cash session,up,60,0.031,right,,,,
+2026-12-07T18:56:16Z,Gold,cash session,down,55,0.233,wrong,,,,
+2026-12-07T21:01:21Z,Nasdaq 100,outside,down,65,0.093,wrong,-0.146,right,,
+2026-12-07T21:02:13Z,S&P 500,outside,down,72,0.035,wrong,-0.112,right,,
+2026-12-07T21:03:04Z,Gold,outside,neutral,50,-0.052,right,-0.364,right,,
+2026-12-07T23:02:31Z,S&P 500,outside,neutral,50,-0.315,right,0.082,right,,
+2026-12-08T01:13:13Z,Nasdaq 100,outside,neutral,50,0.367,right,0.699,wrong,,
+2026-12-08T02:01:56Z,Nasdaq 100,outside,down,65,0.425,wrong,0.613,wrong,,
+2026-12-08T02:19:27Z,Nasdaq 100,outside,neutral,50,0.081,right,0.461,right,,
+2026-12-08T03:12:57Z,Nasdaq 100,outside,down,65,0.051,wrong,0.303,wrong,,
+2026-12-08T06:07:52Z,Nasdaq 100,outside,neutral,50,-0.028,right,-0.388,right,,
+2026-12-08T06:27:22Z,Nasdaq 100,outside,down,60,-0.028,flat,-0.339,right,,
+2026-12-08T07:50:18Z,Nasdaq 100,outside,neutral,50,-0.107,right,-0.107,right,,
+2026-12-08T08:02:50Z,Nasdaq 100,outside,down,60,0.299,wrong,0.021,flat,,
+2026-12-08T09:22:45Z,Gold,outside,down,60,-0.004,flat,-0.408,right,,
+2026-12-08T09:59:09Z,Gold,outside,neutral,50,0.012,right,-0.279,right,,
+2026-12-08T10:26:10Z,S&P 500,outside,down,60,0.021,flat,-0.041,right,,
+2026-12-08T10:45:37Z,Nasdaq 100,outside,neutral,50,0.315,right,0.469,right,,
+2026-12-08T10:46:37Z,S&P 500,outside,neutral,50,0.182,right,0.248,right,,
+2026-12-08T13:07:49Z,Gold,outside,down,60,-0.06,right,-0.052,right,,
+2026-12-08T13:48:19Z,S&P 500,outside,down,65,0.229,wrong,0.032,wrong,,
+2026-12-08T14:04:30Z,Gold,outside,neutral,50,0.388,right,-0.017,right,,
+2026-12-08T14:31:30Z,Gold,cash session,neutral,60,-0.255,right,-0.355,right,-0.556,wrong
+2026-12-08T14:34:11Z,Nasdaq 100,cash session,neutral,60,-0.062,right,0.07,right,0.325,right
+2026-12-08T14:36:44Z,S&P 500,cash session,down,65,-0.289,right,-0.13,right,0.049,wrong
+2026-12-08T14:51:09Z,S&P 500,cash session,neutral,55,-0.661,wrong,-0.291,right,-0.16,right
+2026-12-08T15:13:26Z,Gold,cash session,down,60,-0.202,right,-0.371,right,-0.498,right
+2026-12-08T15:15:58Z,S&P 500,cash session,down,55,-0.195,right,0.319,wrong,0.329,wrong
+2026-12-08T15:19:36Z,Gold,cash session,neutral,50,-0.049,right,-0.247,right,-0.417,wrong
+2026-12-08T15:37:57Z,Gold,cash session,down,60,0.144,wrong,-0.057,right,-0.224,right
+2026-12-08T15:50:51Z,Nasdaq 100,cash session,down,60,0.019,flat,0.585,wrong,0.63,wrong
+2026-12-08T16:02:28Z,Nasdaq 100,cash session,neutral,50,0.468,right,0.755,wrong,,
+2026-12-08T16:57:40Z,Nasdaq 100,cash session,down,60,0.446,wrong,0.514,wrong,,
+2026-12-08T17:19:37Z,Nasdaq 100,cash session,neutral,50,0.39,right,,,,
+2026-12-08T17:39:45Z,Nasdaq 100,cash session,down,60,0.028,flat,,,,
+2026-12-08T18:00:04Z,Nasdaq 100,cash session,neutral,50,-0.141,right,,,,
+2026-12-08T19:25:29Z,Nasdaq 100,cash session,down,65,0.069,wrong,,,,
+2026-12-08T21:01:37Z,Nasdaq 100,outside,neutral,50,-0.006,right,-0.208,right,,
+2026-12-08T21:02:25Z,S&P 500,outside,neutral,50,-0.094,right,-0.213,right,,
+2026-12-08T21:03:11Z,Gold,outside,down,60,-0.063,right,0.291,wrong,,
+2026-12-09T03:06:57Z,Gold,outside,neutral,50,0.504,right,-0.201,right,,
+2026-12-09T11:08:32Z,S&P 500,outside,down,60,-0.077,right,0.846,wrong,,
+2026-12-09T12:32:52Z,S&P 500,outside,neutral,50,0.314,right,0.548,wrong,,
+2026-12-09T12:44:08Z,S&P 500,outside,down,60,0.144,wrong,0.291,wrong,,
+2026-12-09T13:10:18Z,Nasdaq 100,outside,down,70,-0.002,flat,0.461,wrong,,
+2026-12-09T13:34:39Z,Nasdaq 100,outside,neutral,50,0.473,right,0.624,wrong,,
+2026-12-09T13:39:24Z,S&P 500,outside,neutral,50,0.283,right,0.032,right,,
+2026-12-09T14:30:59Z,Nasdaq 100,cash session,neutral,55,0.637,wrong,0.517,right,0.862,wrong
+2026-12-09T14:31:42Z,S&P 500,cash session,neutral,60,0.103,right,-0.06,right,0.13,right
+2026-12-09T14:32:25Z,Gold,cash session,neutral,58,0.236,right,-0.239,right,1.625,wrong
+2026-12-09T15:33:34Z,Gold,cash session,up,58,-0.236,wrong,-1.316,wrong,1.432,right
+2026-12-09T15:45:14Z,S&P 500,cash session,down,58,-0.116,right,-0.699,right,-0.093,right
+2026-12-09T15:49:10Z,Gold,cash session,neutral,50,0.075,right,-0.68,wrong,1.708,wrong
+2026-12-09T16:31:55Z,S&P 500,cash session,neutral,50,-0.147,right,-1.008,wrong,,
+2026-12-09T16:35:31Z,Nasdaq 100,cash session,down,55,-0.386,right,-1.333,right,,
+2026-12-09T16:47:00Z,Nasdaq 100,cash session,neutral,50,-0.211,right,-0.677,wrong,,
+2026-12-09T18:49:15Z,Gold,cash session,down,55,-0.599,right,,,,
+2026-12-09T19:14:43Z,S&P 500,cash session,down,62,0.233,wrong,,,,
+2026-12-09T19:17:15Z,Nasdaq 100,cash session,down,60,0.021,flat,,,,
+2026-12-09T19:41:00Z,Gold,cash session,neutral,65,0.794,wrong,,,,
+2026-12-09T19:42:46Z,Nasdaq 100,cash session,neutral,50,-0.235,right,,,,
+2026-12-09T19:47:49Z,Gold,cash session,down,60,1.677,wrong,,,,
+2026-12-09T21:01:45Z,Nasdaq 100,outside,neutral,50,-0.147,right,-0.377,right,,
+2026-12-09T21:02:33Z,S&P 500,outside,neutral,50,-0.103,right,-0.246,right,,
+2026-12-09T21:03:18Z,Gold,outside,up,60,-0.363,wrong,-1.088,wrong,,
+2026-12-09T21:32:06Z,Gold,outside,down,60,0.046,wrong,-0.962,right,,
+2026-12-09T21:49:16Z,Gold,outside,up,60,-0.111,wrong,-1.991,wrong,,
+2026-12-09T23:03:28Z,Gold,outside,down,60,0.192,wrong,-1.1,right,,
+2026-12-09T23:38:55Z,Gold,outside,neutral,50,-0.337,right,-1.358,wrong,,
+2026-12-10T01:17:17Z,S&P 500,outside,down,62,-0.522,right,-0.423,right,,
+2026-12-10T01:25:34Z,Nasdaq 100,outside,down,62,-0.696,right,-0.16,right,,
+2026-12-10T01:37:34Z,Gold,outside,down,60,-0.3,right,0.115,wrong,,
+2026-12-10T02:47:01Z,Nasdaq 100,outside,neutral,50,0.368,right,0.274,right,,
+2026-12-10T02:56:18Z,S&P 500,outside,neutral,50,-0.07,right,0.124,right,,
+2026-12-10T03:54:43Z,Gold,outside,neutral,50,0.594,right,-0.21,right,,
+2026-12-10T05:33:48Z,Gold,outside,down,60,-0.384,right,-0.579,right,,
+2026-12-10T08:06:09Z,S&P 500,outside,down,60,-0.098,right,-0.064,right,,
+2026-12-10T08:28:47Z,S&P 500,outside,neutral,50,0.12,right,0.256,right,,
+2026-12-10T09:45:59Z,Nasdaq 100,outside,down,60,0.017,flat,-0.07,right,,
+2026-12-10T10:38:33Z,Nasdaq 100,outside,neutral,50,0.258,right,1.1,wrong,,
+2026-12-10T11:52:39Z,Gold,outside,neutral,50,-0.025,right,-0.97,wrong,,
+2026-12-10T12:11:49Z,Gold,outside,down,60,0.314,wrong,-0.555,right,,
+2026-12-10T12:23:47Z,Gold,outside,neutral,50,0.316,right,-1.221,wrong,,
+2026-12-10T13:19:40Z,Gold,outside,down,60,-0.725,right,-1.758,right,,
+2026-12-10T13:32:15Z,Gold,outside,neutral,50,0.398,right,-1.547,wrong,,
+2026-12-10T13:46:15Z,S&P 500,outside,down,62,0.775,wrong,-1.285,right,,
+2026-12-10T13:59:54Z,Nasdaq 100,outside,down,60,1.386,wrong,-1.224,right,,
+2026-12-10T14:27:44Z,Gold,outside,down,60,-0.59,right,-1.642,right,,
+2026-12-10T14:29:26Z,Nasdaq 100,outside,neutral,50,-0.183,right,-1.684,wrong,,
+2026-12-10T14:30:20Z,S&P 500,cash session,down,62,-0.467,right,-1.713,right,-1.997,right
+2026-12-10T14:31:16Z,Gold,cash session,down,60,-1.168,right,-1.756,right,-2.551,right
+2026-12-10T14:33:21Z,Nasdaq 100,cash session,neutral,50,-1.372,wrong,-2.616,wrong,-2.971,wrong
+2026-12-10T14:36:20Z,S&P 500,cash session,neutral,62,-1.193,wrong,-2.292,wrong,-2.541,wrong
+2026-12-10T14:38:38Z,Gold,cash session,neutral,60,-0.786,wrong,-1.459,wrong,-2.143,wrong
+2026-12-10T14:48:05Z,S&P 500,cash session,down,55,-0.865,right,-2.262,right,-2.54,right
+2026-12-10T15:03:25Z,Gold,cash session,down,60,-0.116,right,-1.18,right,-1.564,right
+2026-12-10T15:49:58Z,S&P 500,cash session,neutral,75,-0.785,wrong,-1.317,wrong,-1.617,wrong
+2026-12-10T16:02:50Z,S&P 500,cash session,down,65,-0.026,flat,-0.802,right,,
+2026-12-10T16:10:45Z,Nasdaq 100,cash session,down,78,-0.269,right,-1.119,right,,
+2026-12-10T21:01:21Z,Nasdaq 100,outside,down,78,-0.148,right,-0.249,right,,
+2026-12-10T21:02:15Z,S&P 500,outside,down,75,-0.114,right,-0.087,right,,
+2026-12-10T21:03:21Z,Gold,outside,down,60,-0.261,right,-0.637,right,,
+2026-12-11T00:25:52Z,S&P 500,outside,neutral,50,0.019,right,0.031,right,,
+2026-12-11T00:54:07Z,Nasdaq 100,outside,neutral,50,-0.699,right,-0.375,right,,
+2026-12-11T01:07:59Z,Nasdaq 100,outside,down,60,-0.455,right,-0.087,right,,
+2026-12-11T01:41:59Z,Nasdaq 100,outside,neutral,50,-0.177,right,0.002,right,,
+2026-12-11T01:52:44Z,Nasdaq 100,outside,down,60,0.037,wrong,0.208,wrong,,
+2026-12-11T02:03:46Z,Nasdaq 100,outside,neutral,50,-0.064,right,0.029,right,,
+2026-12-11T02:33:59Z,Nasdaq 100,outside,down,60,0.531,wrong,0.259,wrong,,
+2026-12-11T02:44:54Z,Nasdaq 100,outside,neutral,50,0.313,right,0.223,right,,
+2026-12-11T03:31:35Z,S&P 500,outside,down,60,0.002,flat,-0.243,right,,
+2026-12-11T03:35:55Z,Nasdaq 100,outside,down,60,0.075,wrong,-0.25,right,,
+2026-12-11T03:46:45Z,Nasdaq 100,outside,neutral,50,0.087,right,-0.142,right,,
+2026-12-11T06:27:57Z,S&P 500,outside,neutral,50,0.005,right,0.56,wrong,,
+2026-12-11T07:39:23Z,Gold,outside,up,60,0.682,right,1.314,right,,
+2026-12-11T08:32:16Z,Nasdaq 100,outside,down,60,0.126,wrong,1.411,wrong,,
+2026-12-11T08:48:50Z,Nasdaq 100,outside,neutral,50,0.274,right,1.043,wrong,,
+2026-12-11T09:19:43Z,S&P 500,outside,down,60,0.441,wrong,0.637,wrong,,
+2026-12-11T09:37:33Z,Gold,outside,neutral,50,0.117,right,0.294,right,,
+2026-12-11T09:42:52Z,S&P 500,outside,neutral,50,0.48,right,0.516,right,,
+2026-12-11T09:48:53Z,Gold,outside,down,60,-0.039,right,-0.197,right,,
+2026-12-11T10:12:34Z,Nasdaq 100,outside,down,62,0.419,wrong,0.276,wrong,,
+2026-12-11T10:14:21Z,S&P 500,outside,down,60,0.255,wrong,0.166,wrong,,
+2026-12-11T10:25:40Z,Nasdaq 100,outside,up,62,-0.071,wrong,-0.01,flat,,
+2026-12-11T10:27:30Z,S&P 500,outside,neutral,50,0.049,right,-0.038,right,,
+2026-12-11T10:36:40Z,Nasdaq 100,outside,down,62,0.252,wrong,0.244,wrong,,
+2026-12-11T11:20:44Z,Nasdaq 100,outside,neutral,50,0.205,right,-0.121,right,,
+2026-12-11T11:47:09Z,Gold,outside,up,60,-0.443,wrong,-1.157,wrong,,
+2026-12-11T12:42:07Z,Gold,outside,neutral,50,-0.047,right,-0.323,right,,
+2026-12-11T12:45:44Z,S&P 500,outside,down,60,-0.049,right,0.87,wrong,,
+2026-12-11T12:59:59Z,Gold,outside,down,60,0.144,wrong,0.112,wrong,,
+2026-12-11T13:37:08Z,Gold,outside,neutral,50,-0.425,right,-0.5,right,,
+2026-12-11T14:16:36Z,Gold,outside,down,60,-0.986,right,-0.076,right,,
+2026-12-11T14:27:24Z,Gold,outside,neutral,50,-0.766,right,-0.087,right,,
+2026-12-11T14:31:15Z,Nasdaq 100,cash session,neutral,60,0.575,right,1.381,wrong,0.821,right
+2026-12-11T14:32:11Z,S&P 500,cash session,down,60,0.399,wrong,0.798,wrong,0.174,wrong
+2026-12-11T14:33:02Z,Gold,cash session,neutral,55,-0.501,right,-0.06,right,-0.13,right
+2026-12-11T14:38:09Z,S&P 500,cash session,neutral,60,0.454,right,0.94,wrong,0.293,right
+2026-12-11T15:00:00Z,S&P 500,cash session,down,60,0.802,wrong,1.011,wrong,0.434,wrong
+2026-12-11T15:01:43Z,Gold,cash session,down,60,0.182,wrong,1.027,wrong,0.873,wrong
+2026-12-11T15:50:46Z,Nasdaq 100,cash session,up,58,0.479,right,0.525,right,0.311,right
+2026-12-11T16:14:01Z,S&P 500,cash session,up,60,0.31,right,-0.297,wrong,,
+2026-12-11T16:47:26Z,S&P 500,cash session,down,55,0.068,wrong,-0.274,right,,
+2026-12-11T17:01:24Z,S&P 500,cash session,up,60,0.188,right,,,,
+2026-12-11T17:17:31Z,Nasdaq 100,cash session,neutral,50,0.112,right,,,,
+2026-12-11T17:47:05Z,Nasdaq 100,cash session,up,58,0.148,right,,,,
+2026-12-11T18:01:42Z,S&P 500,cash session,down,55,-0.07,right,,,,
+2026-12-11T18:18:35Z,Nasdaq 100,cash session,neutral,50,-0.206,right,,,,
+2026-12-11T18:39:03Z,Nasdaq 100,cash session,up,58,-0.259,wrong,,,,
+2026-12-11T19:00:13Z,Nasdaq 100,cash session,neutral,50,-0.311,right,,,,
+2026-12-11T19:10:47Z,Gold,cash session,up,55,-0.13,wrong,,,,
+2026-12-11T19:19:35Z,Gold,cash session,down,60,-0.017,flat,,,,
+2026-12-11T21:01:28Z,Nasdaq 100,outside,neutral,50,0.211,right,0.28,right,,
+2026-12-11T21:02:18Z,S&P 500,outside,down,65,0.205,wrong,0.316,wrong,,
+2026-12-11T21:03:01Z,Gold,outside,down,60,0.289,wrong,0.181,wrong,,
+2026-12-11T21:18:18Z,Gold,outside,neutral,50,0.114,right,0.058,right,,
+2026-12-13T23:20:35Z,S&P 500,outside,neutral,50,0.067,right,0.106,right,,
+2026-12-14T01:33:42Z,Gold,outside,down,60,-0.05,right,-0.351,right,,
+2026-12-14T01:35:28Z,Nasdaq 100,outside,down,60,0.044,wrong,-0.267,right,,
+2026-12-14T01:52:31Z,Nasdaq 100,outside,neutral,50,0.203,right,-0.18,right,,
+2026-12-14T09:21:47Z,S&P 500,outside,down,60,-0.352,right,-0.559,right,,
+2026-12-14T10:43:04Z,S&P 500,outside,neutral,50,0.218,right,0.536,wrong,,
+2026-12-14T12:42:34Z,Gold,outside,neutral,60,0.144,right,-1.03,wrong,,
+2026-12-14T13:23:57Z,Gold,outside,down,60,0.085,wrong,-1.053,right,,
+2026-12-14T13:47:25Z,Gold,outside,neutral,50,-0.182,right,-1.138,wrong,,
+2026-12-14T14:27:57Z,Gold,outside,down,60,-0.567,right,-0.81,right,,
+2026-12-14T14:31:07Z,Nasdaq 100,cash session,neutral,50,0.927,wrong,-0.624,wrong,-1.576,wrong
+2026-12-14T14:31:50Z,S&P 500,cash session,neutral,50,0.294,right,-0.8,wrong,-1.486,wrong
+2026-12-14T14:32:41Z,Gold,cash session,down,60,-0.51,right,-0.748,right,-0.913,right
+2026-12-14T15:05:32Z,Nasdaq 100,cash session,up,60,-0.321,wrong,-1.452,wrong,-2.534,wrong
+2026-12-14T15:11:46Z,Nasdaq 100,cash session,neutral,50,-0.374,right,-1.543,wrong,-2.468,wrong
+2026-12-14T15:22:22Z,S&P 500,cash session,down,55,-0.251,right,-1.223,right,-1.843,right
+2026-12-14T15:35:53Z,Nasdaq 100,cash session,down,55,-0.751,right,-1.477,right,-2.376,right
+2026-12-14T15:53:41Z,S&P 500,cash session,neutral,50,-0.793,wrong,-0.854,wrong,-1.483,wrong
+2026-12-14T16:50:21Z,Nasdaq 100,cash session,neutral,50,-0.269,right,-0.566,right,,
+2026-12-14T16:51:02Z,S&P 500,cash session,down,65,-0.219,right,-0.431,right,,
+2026-12-14T17:27:05Z,Nasdaq 100,cash session,down,65,0.182,wrong,,,,
+2026-12-14T18:37:46Z,Nasdaq 100,cash session,neutral,65,-0.173,right,,,,
+2026-12-14T19:08:48Z,S&P 500,cash session,neutral,50,-0.129,right,,,,
+2026-12-14T21:01:43Z,Nasdaq 100,outside,down,70,0.697,wrong,0.523,wrong,,
+2026-12-14T21:02:23Z,S&P 500,outside,down,65,0.41,wrong,0.357,wrong,,
+2026-12-14T21:03:04Z,Gold,outside,down,60,0.143,wrong,0.362,wrong,,
+2026-12-15T00:47:28Z,Nasdaq 100,outside,neutral,50,-0.267,right,0.125,right,,
+2026-12-15T01:02:27Z,S&P 500,outside,neutral,50,-0.156,right,0.545,wrong,,
+2026-12-15T01:21:16Z,Nasdaq 100,outside,down,60,0.04,wrong,0.61,wrong,,
+2026-12-15T01:33:09Z,Nasdaq 100,outside,neutral,50,0.248,right,0.568,right,,
+2026-12-15T01:44:36Z,Nasdaq 100,outside,down,60,0.196,wrong,0.589,wrong,,
+2026-12-15T02:25:27Z,Nasdaq 100,outside,neutral,50,0.267,right,0.471,right,,
+2026-12-15T02:49:45Z,Gold,outside,neutral,50,0.042,right,0.099,right,,
+2026-12-15T03:01:10Z,Gold,outside,up,60,0.243,right,0.411,right,,
+2026-12-15T04:59:49Z,Nasdaq 100,outside,down,60,0.167,wrong,0.033,wrong,,
+2026-12-15T05:23:42Z,Nasdaq 100,outside,neutral,50,0.029,right,-0.128,right,,
+2026-12-15T05:39:12Z,Gold,outside,neutral,50,0.015,right,0.02,right,,
+2026-12-15T05:41:40Z,Nasdaq 100,outside,down,60,0.136,wrong,-0.14,right,,
+2026-12-15T09:42:11Z,S&P 500,outside,down,60,-0.109,right,0.042,wrong,,
+2026-12-15T09:53:02Z,Gold,outside,down,60,-0.026,flat,-0.466,right,,
+2026-12-15T10:15:56Z,S&P 500,outside,neutral,50,0.012,right,0.105,right,,
+2026-12-15T10:32:17Z,Nasdaq 100,outside,neutral,50,0.048,right,0.381,right,,
+2026-12-15T10:45:27Z,Nasdaq 100,outside,down,60,0.236,wrong,0.501,wrong,,
+2026-12-15T11:01:39Z,Nasdaq 100,outside,neutral,50,-0.04,right,-0.224,right,,
+2026-12-15T11:19:19Z,Nasdaq 100,outside,down,60,0.194,wrong,-0.504,right,,
+2026-12-15T11:34:06Z,Nasdaq 100,outside,neutral,50,0.377,right,-0.595,right,,
+2026-12-15T12:08:50Z,S&P 500,outside,down,60,0.248,wrong,-0.937,right,,
+2026-12-15T12:30:16Z,Nasdaq 100,outside,down,60,0.25,wrong,-0.536,right,,
+2026-12-15T12:34:58Z,S&P 500,outside,neutral,50,-0.138,right,-1.065,wrong,,
+2026-12-15T12:36:41Z,Nasdaq 100,outside,neutral,50,-0.124,right,-0.7,wrong,,
+2026-12-15T13:12:51Z,Nasdaq 100,outside,down,60,-0.386,right,-1.075,right,,
+2026-12-15T13:32:11Z,Nasdaq 100,outside,neutral,50,-0.059,right,-0.913,wrong,,
+2026-12-15T13:43:30Z,Nasdaq 100,outside,down,65,0.04,wrong,-0.831,right,,
+2026-12-15T14:24:07Z,Gold,outside,neutral,60,0.289,right,0.976,wrong,,
+2026-12-15T14:31:32Z,Nasdaq 100,cash session,down,65,-0.826,right,-0.982,right,-1.856,right
+2026-12-15T14:32:28Z,S&P 500,cash session,neutral,50,-0.745,wrong,-1.136,wrong,-1.686,wrong
+2026-12-15T14:33:29Z,Gold,cash session,neutral,60,0.007,right,0.81,wrong,0.49,right
+2026-12-15T14:43:45Z,Nasdaq 100,cash session,neutral,65,-0.633,wrong,-1.13,wrong,-1.646,wrong
+2026-12-15T15:06:20Z,Nasdaq 100,cash session,down,60,-0.217,right,-0.555,right,-1.2,right
+2026-12-15T15:08:43Z,Gold,cash session,down,60,0.034,wrong,0.526,wrong,0.24,wrong
+2026-12-15T15:11:26Z,S&P 500,cash session,down,65,-0.107,right,-0.497,right,-1.088,right
+2026-12-15T18:09:25Z,Nasdaq 100,cash session,up,55,-0.711,wrong,,,,
+2026-12-15T18:21:44Z,Nasdaq 100,cash session,neutral,50,0.1,right,,,,
+2026-12-15T18:23:39Z,Gold,cash session,up,60,-0.195,wrong,,,,
+2026-12-15T18:36:41Z,Nasdaq 100,cash session,down,60,0.261,wrong,,,,
+2026-12-15T19:13:47Z,Gold,cash session,down,60,0.069,wrong,,,,
+2026-12-15T19:20:05Z,Nasdaq 100,cash session,neutral,50,-0.285,right,,,,
+2026-12-15T21:01:31Z,Nasdaq 100,outside,down,65,0.025,flat,-0.414,right,,
+2026-12-15T21:02:13Z,S&P 500,outside,down,75,-0.051,right,-0.373,right,,
+2026-12-15T21:03:22Z,Gold,outside,down,60,-0.077,right,-0.368,right,,
+2026-12-16T00:50:50Z,Nasdaq 100,outside,neutral,50,-0.146,right,1.324,wrong,,
+2026-12-16T01:08:55Z,Nasdaq 100,outside,down,60,0.154,wrong,1.603,wrong,,
+2026-12-16T01:44:50Z,Nasdaq 100,outside,neutral,50,0.937,wrong,1.668,wrong,,
+2026-12-16T02:20:34Z,Nasdaq 100,outside,down,60,0.909,wrong,1.181,wrong,,
+2026-12-16T02:38:10Z,S&P 500,outside,neutral,50,0.644,wrong,0.655,wrong,,
+2026-12-16T03:11:25Z,Nasdaq 100,outside,neutral,50,0.118,right,0.114,right,,
+2026-12-16T11:40:52Z,S&P 500,outside,down,65,0.1,wrong,-0.409,right,,
+2026-12-16T12:23:21Z,S&P 500,outside,neutral,50,-0.002,right,-0.445,right,,
+2026-12-16T14:31:46Z,Nasdaq 100,cash session,neutral,50,-0.059,right,-0.198,right,0.62,right
+2026-12-16T14:32:42Z,S&P 500,cash session,down,55,0.099,wrong,0.39,wrong,0.69,wrong
+2026-12-16T14:33:30Z,Gold,cash session,down,60,-0.388,right,-0.731,right,0.325,wrong
+2026-12-16T14:39:22Z,S&P 500,cash session,neutral,55,-0.194,right,0.362,right,0.648,wrong
+2026-12-16T14:50:43Z,S&P 500,cash session,down,55,0.083,wrong,1.081,wrong,0.928,wrong
+2026-12-16T16:06:49Z,Nasdaq 100,cash session,down,60,0.683,wrong,1.739,wrong,,
+2026-12-16T16:15:42Z,Nasdaq 100,cash session,neutral,50,0.687,right,1.735,wrong,,
+2026-12-16T16:22:13Z,Nasdaq 100,cash session,down,60,0.353,wrong,1.603,wrong,,
+2026-12-16T16:34:26Z,Nasdaq 100,cash session,neutral,50,0.54,right,1.82,wrong,,
+2026-12-16T19:42:50Z,S&P 500,cash session,up,65,0.138,right,,,,
+2026-12-16T21:01:21Z,S&P 500,outside,down,60,0.231,wrong,0.292,wrong,,
+2026-12-16T21:01:59Z,Gold,outside,down,60,0.053,wrong,0.201,wrong,,
+2026-12-16T21:03:48Z,Nasdaq 100,outside,neutral,50,0.227,right,0.464,right,,
+2026-12-16T23:03:12Z,S&P 500,outside,neutral,50,0.042,right,0.458,right,,
+2026-12-16T23:30:05Z,Gold,outside,neutral,50,-0.276,right,0.222,right,,
+2026-12-16T23:41:24Z,Gold,outside,up,60,-0.031,wrong,0.261,right,,
+2026-12-17T00:39:05Z,Gold,outside,neutral,50,0.192,right,0.378,right,,
+2026-12-17T01:03:44Z,Gold,outside,down,60,0.209,wrong,0.293,wrong,,
+2026-12-17T01:40:54Z,Gold,outside,neutral,50,0.238,right,0.127,right,,
+2026-12-17T02:14:03Z,Gold,outside,down,60,-0.072,right,0.018,flat,,
+2026-12-17T02:34:03Z,Gold,outside,neutral,50,-0.015,right,0.148,right,,
+2026-12-17T09:11:20Z,Nasdaq 100,outside,up,65,0.291,right,0.362,right,,
+2026-12-17T10:23:09Z,Nasdaq 100,outside,neutral,50,0.073,right,-0.077,right,,
+2026-12-17T13:23:33Z,Nasdaq 100,outside,up,62,-0.039,wrong,1.957,right,,
+2026-12-17T13:31:38Z,Nasdaq 100,outside,neutral,50,0.418,right,2.238,wrong,,
+2026-12-17T14:01:47Z,S&P 500,outside,down,60,0.836,wrong,1.771,wrong,,
+2026-12-17T14:31:09Z,S&P 500,cash session,neutral,60,0.827,wrong,1.654,wrong,1.877,wrong
+2026-12-17T14:32:05Z,Gold,cash session,neutral,60,-0.113,right,1.001,wrong,0.908,wrong
+2026-12-17T14:34:09Z,Nasdaq 100,cash session,neutral,50,0.871,wrong,2.013,wrong,2.245,wrong
+2026-12-17T15:03:10Z,Nasdaq 100,cash session,up,65,0.146,right,0.916,right,1.375,right
+2026-12-17T15:04:29Z,Gold,cash session,down,55,0.228,wrong,1.186,wrong,1.175,wrong
+2026-12-17T15:06:41Z,S&P 500,cash session,up,70,0.145,right,0.677,right,1.055,right
+2026-12-17T15:40:42Z,Nasdaq 100,cash session,neutral,50,0.635,right,0.938,wrong,1.378,wrong
+2026-12-17T15:52:19Z,Nasdaq 100,cash session,up,65,0.637,right,0.855,right,1.18,right
+2026-12-17T16:21:00Z,Gold,cash session,neutral,50,0.371,right,0.855,wrong,,
+2026-12-17T17:03:11Z,Gold,cash session,down,60,0.633,wrong,,,,
+2026-12-17T17:21:44Z,S&P 500,cash session,down,55,0.277,wrong,,,,
+2026-12-17T17:37:39Z,Gold,cash session,up,60,0.182,right,,,,
+2026-12-17T17:47:33Z,S&P 500,cash session,up,70,0.082,right,,,,
+2026-12-17T21:01:22Z,Nasdaq 100,outside,up,65,-0.629,wrong,-0.837,wrong,,
+2026-12-17T21:02:16Z,S&P 500,outside,up,60,-0.196,wrong,-0.379,wrong,,
+2026-12-17T21:03:05Z,Gold,outside,up,60,-0.193,wrong,-0.15,wrong,,
+2026-12-17T21:13:37Z,Gold,outside,neutral,50,-0.08,right,-0.069,right,,
+2026-12-17T23:01:52Z,Nasdaq 100,outside,neutral,50,-0.285,right,-0.351,right,,
+2026-12-17T23:02:42Z,S&P 500,outside,down,60,-0.128,right,-0.229,right,,
+2026-12-17T23:29:08Z,Nasdaq 100,outside,down,60,0.101,wrong,-0.013,flat,,
+2026-12-17T23:51:24Z,Nasdaq 100,outside,neutral,50,0.068,right,-0.068,right,,
+2026-12-18T00:18:33Z,S&P 500,outside,neutral,50,-0.115,right,-0.062,right,,
+2026-12-18T00:21:29Z,Nasdaq 100,outside,down,60,-0.068,right,-0.134,right,,
+2026-12-18T01:09:09Z,Nasdaq 100,outside,neutral,50,-0.035,right,-0.127,right,,
+2026-12-18T05:25:38Z,Nasdaq 100,outside,down,60,0.057,wrong,0.533,wrong,,
+2026-12-18T05:36:45Z,Nasdaq 100,outside,neutral,50,0.006,right,0.607,wrong,,
+2026-12-18T07:54:30Z,Nasdaq 100,outside,down,62,0.304,wrong,0.455,wrong,,
+2026-12-18T08:27:26Z,Nasdaq 100,outside,neutral,50,0.311,right,0.41,right,,
+2026-12-18T09:02:11Z,Gold,outside,down,60,-0.22,right,-0.092,right,,
+2026-12-18T09:19:48Z,Nasdaq 100,outside,down,62,0.061,wrong,-0.035,right,,
+2026-12-18T09:26:19Z,Nasdaq 100,outside,neutral,50,-0.053,right,-0.138,right,,
+2026-12-18T10:57:25Z,Nasdaq 100,outside,down,60,0.182,wrong,0.424,wrong,,
+2026-12-18T11:54:59Z,Nasdaq 100,outside,neutral,50,-0.05,right,1.164,wrong,,
+2026-12-18T12:40:06Z,Nasdaq 100,outside,down,60,-0.178,right,1.59,wrong,,
+2026-12-18T13:15:37Z,S&P 500,outside,down,60,0.111,wrong,1.87,wrong,,
+2026-12-18T14:24:50Z,S&P 500,outside,neutral,50,0.642,wrong,1.354,wrong,,
+2026-12-18T14:31:06Z,Gold,cash session,down,60,-0.166,right,0.487,wrong,0.139,wrong
+2026-12-18T14:32:45Z,Nasdaq 100,cash session,down,60,0.548,wrong,1.758,wrong,2.0,wrong
+2026-12-18T14:33:33Z,S&P 500,cash session,neutral,58,0.732,wrong,1.508,wrong,1.649,wrong
+2026-12-18T14:39:29Z,Nasdaq 100,cash session,neutral,50,0.426,right,1.288,wrong,1.646,wrong
+2026-12-18T15:02:04Z,Nasdaq 100,cash session,up,60,0.982,right,1.622,right,1.78,right
+2026-12-18T15:12:51Z,Nasdaq 100,cash session,down,60,1.224,wrong,1.542,wrong,1.791,wrong
+2026-12-18T15:14:48Z,S&P 500,cash session,up,60,0.919,right,0.995,right,1.148,right
+2026-12-18T15:31:24Z,Nasdaq 100,cash session,up,62,0.851,right,1.095,right,1.376,right
+2026-12-18T15:38:07Z,Nasdaq 100,cash session,neutral,50,0.799,wrong,0.963,wrong,1.254,wrong
+2026-12-18T15:48:51Z,Nasdaq 100,cash session,up,65,0.6,right,0.713,right,0.92,right
+2026-12-18T16:22:15Z,Nasdaq 100,cash session,neutral,50,0.458,right,0.382,right,,
+2026-12-18T16:37:00Z,Nasdaq 100,cash session,up,65,0.266,right,0.327,right,,
+2026-12-18T17:10:27Z,Nasdaq 100,cash session,neutral,50,-0.106,right,,,,
+2026-12-18T17:35:05Z,Nasdaq 100,cash session,up,65,0.078,right,,,,
+2026-12-18T17:59:38Z,Nasdaq 100,cash session,neutral,50,0.316,right,,,,
+2026-12-18T18:08:38Z,S&P 500,cash session,down,55,0.116,wrong,,,,
+2026-12-18T18:10:28Z,Nasdaq 100,cash session,up,65,0.208,right,,,,
+2026-12-18T19:39:54Z,S&P 500,cash session,up,60,0.095,right,,,,
+2026-12-18T21:02:17Z,Nasdaq 100,outside,up,60,-0.009,flat,0.199,right,,
+2026-12-18T21:03:24Z,S&P 500,outside,up,60,-0.039,wrong,0.12,right,,
+2026-12-18T21:04:13Z,Gold,outside,down,60,0.146,wrong,0.075,wrong,,
+2026-12-18T21:32:51Z,Nasdaq 100,outside,neutral,50,0.081,right,0.257,right,,
+2026-12-18T21:46:35Z,Gold,outside,neutral,50,-0.031,right,0.064,right,,
+2026-12-20T23:06:32Z,S&P 500,outside,neutral,50,0.002,right,-0.038,right,,
+2026-12-21T04:26:11Z,Nasdaq 100,outside,up,62,0.013,flat,0.106,right,,
+2026-12-21T05:14:55Z,Nasdaq 100,outside,neutral,50,0.134,right,0.328,right,,
+2026-12-21T06:46:25Z,Nasdaq 100,outside,up,62,0.02,flat,0.077,right,,
+2026-12-21T10:08:26Z,Nasdaq 100,outside,neutral,50,-0.059,right,-0.234,right,,
+2026-12-21T11:12:09Z,S&P 500,outside,up,60,0.059,right,-0.074,wrong,,
+2026-12-21T14:18:30Z,Gold,outside,down,65,0.032,wrong,-0.159,right,,
+2026-12-21T14:36:04Z,Nasdaq 100,cash session,neutral,60,-0.724,wrong,-0.599,wrong,-0.32,right
+2026-12-21T14:38:02Z,S&P 500,cash session,neutral,65,-0.01,right,-0.161,right,0.002,right
+2026-12-21T14:38:48Z,Gold,cash session,down,65,-0.227,right,-0.203,right,-0.255,right
+2026-12-21T14:50:40Z,Gold,cash session,neutral,65,-0.245,right,-0.272,right,-0.402,right
+2026-12-21T15:02:23Z,Gold,cash session,down,60,0.206,wrong,-0.043,right,-0.054,right
+2026-12-21T15:09:16Z,Nasdaq 100,cash session,down,65,0.533,wrong,0.396,wrong,0.703,wrong
+2026-12-21T15:16:28Z,Nasdaq 100,cash session,neutral,50,0.018,right,0.148,right,0.472,right
+2026-12-21T15:27:53Z,Nasdaq 100,cash session,down,60,-0.034,right,0.2,wrong,0.485,wrong
+2026-12-21T15:39:10Z,Nasdaq 100,cash session,neutral,50,-0.214,right,-0.02,right,0.304,right
+2026-12-21T17:21:22Z,Nasdaq 100,cash session,down,60,0.301,wrong,,,,
+2026-12-21T17:36:41Z,Nasdaq 100,cash session,neutral,50,0.052,right,,,,
+2026-12-21T21:01:38Z,Nasdaq 100,outside,neutral,50,-0.12,right,-0.26,right,,
+2026-12-21T21:02:28Z,S&P 500,outside,neutral,50,-0.04,right,-0.077,right,,
+2026-12-21T21:03:01Z,Gold,outside,down,60,0.012,flat,-0.228,right,,
+2026-12-21T23:21:50Z,Gold,outside,neutral,50,-0.15,right,-0.158,right,,
+2026-12-22T01:46:30Z,Nasdaq 100,outside,up,60,-0.056,wrong,-0.629,wrong,,
+2026-12-22T03:44:03Z,Nasdaq 100,outside,neutral,50,-0.214,right,-0.631,wrong,,
+2026-12-22T04:07:48Z,Nasdaq 100,outside,down,60,0.038,wrong,-0.564,right,,
+2026-12-22T09:25:47Z,Nasdaq 100,outside,neutral,50,-0.356,right,-0.736,wrong,,
+2026-12-22T09:42:33Z,Nasdaq 100,outside,down,65,-0.074,right,-0.332,right,,
+2026-12-22T09:48:33Z,S&P 500,outside,down,60,-0.015,flat,-0.154,right,,
+2026-12-22T10:36:59Z,Gold,outside,down,60,-0.038,right,0.046,wrong,,
+2026-12-22T11:20:51Z,S&P 500,outside,neutral,50,-0.037,right,-0.126,right,,
+2026-12-22T13:09:45Z,S&P 500,outside,down,60,0.236,wrong,-0.186,right,,
+2026-12-22T14:11:10Z,Nasdaq 100,outside,neutral,50,-0.575,wrong,-0.681,wrong,,
+2026-12-22T14:16:01Z,S&P 500,outside,up,60,-0.133,wrong,-0.342,wrong,,
+2026-12-22T14:31:30Z,Nasdaq 100,cash session,neutral,60,-0.027,right,-0.3,right,0.067,right
+2026-12-22T14:32:19Z,S&P 500,cash session,neutral,50,0.018,right,-0.15,right,0.058,right
+2026-12-22T14:33:19Z,Gold,cash session,neutral,55,0.407,right,-0.176,right,0.104,right
+2026-12-22T15:02:28Z,Nasdaq 100,cash session,down,60,0.13,wrong,0.232,wrong,0.403,wrong
+2026-12-22T15:03:02Z,S&P 500,cash session,down,60,0.051,wrong,0.234,wrong,0.279,wrong
+2026-12-22T15:06:44Z,Gold,cash session,up,58,-0.248,wrong,-0.502,wrong,-0.292,wrong
+2026-12-22T15:26:23Z,Nasdaq 100,cash session,neutral,50,-0.511,wrong,-0.151,right,0.104,right
+2026-12-22T15:36:52Z,Nasdaq 100,cash session,down,60,-0.221,right,0.162,wrong,0.326,wrong
+2026-12-22T15:45:03Z,Gold,cash session,down,58,-0.306,right,-0.262,right,-0.176,right
+2026-12-22T15:48:52Z,S&P 500,cash session,neutral,50,-0.163,right,-0.094,right,0.105,right
+2026-12-22T17:02:43Z,S&P 500,cash session,down,60,-0.164,right,,,,
+2026-12-22T18:43:04Z,S&P 500,cash session,neutral,50,-0.062,right,,,,
+2026-12-22T18:45:47Z,Nasdaq 100,cash session,neutral,50,-0.049,right,,,,
+2026-12-22T21:01:04Z,Nasdaq 100,outside,neutral,50,0.176,right,0.009,right,,
+2026-12-22T21:01:45Z,S&P 500,outside,neutral,50,0.064,right,-0.009,right,,
+2026-12-22T21:02:30Z,Gold,outside,neutral,50,0.043,right,0.146,right,,
+2026-12-23T02:21:54Z,Nasdaq 100,outside,down,60,0.112,wrong,0.174,wrong,,
+2026-12-23T04:43:04Z,Nasdaq 100,outside,neutral,50,-0.151,right,0.286,right,,
+2026-12-23T06:46:18Z,Nasdaq 100,outside,down,60,0.766,wrong,0.697,wrong,,
+2026-12-23T07:07:16Z,Nasdaq 100,outside,neutral,50,0.348,right,0.399,right,,
+2026-12-23T14:31:06Z,S&P 500,cash session,neutral,50,0.312,wrong,0.736,wrong,1.02,wrong
+2026-12-23T14:31:57Z,Gold,cash session,neutral,60,-0.185,right,0.537,right,1.03,wrong
+2026-12-23T14:33:22Z,Nasdaq 100,cash session,neutral,60,0.387,right,0.918,wrong,1.29,wrong
+2026-12-23T15:05:06Z,Nasdaq 100,cash session,up,65,-0.145,wrong,0.365,right,0.698,right
+2026-12-23T15:17:41Z,Nasdaq 100,cash session,neutral,50,-0.063,right,0.367,right,0.791,wrong
+2026-12-23T15:20:22Z,Gold,cash session,down,60,0.228,wrong,0.902,wrong,1.361,wrong
+2026-12-23T17:03:18Z,S&P 500,cash session,down,56,0.147,wrong,,,,
+2026-12-23T17:04:04Z,Gold,cash session,neutral,50,0.357,right,,,,
+2026-12-23T17:14:19Z,Gold,cash session,down,60,0.163,wrong,,,,
+2026-12-23T17:15:49Z,S&P 500,cash session,neutral,50,0.234,right,,,,
+2026-12-23T17:43:53Z,Nasdaq 100,cash session,up,60,0.139,right,,,,
+2026-12-23T17:44:37Z,Gold,cash session,neutral,50,-0.043,right,,,,
+2026-12-23T17:46:10Z,S&P 500,cash session,up,65,0.168,right,,,,
+2026-12-23T18:10:27Z,Gold,cash session,up,58,0.143,right,,,,
+2026-12-23T19:03:16Z,Gold,cash session,neutral,50,0.09,right,,,,
+2026-12-23T19:56:51Z,Gold,cash session,down,58,0.314,wrong,,,,
+2026-12-23T21:01:03Z,Nasdaq 100,outside,up,60,0.127,right,-0.214,wrong,,
+2026-12-23T21:01:44Z,S&P 500,outside,up,65,0.117,right,-0.021,flat,,
+2026-12-23T21:02:23Z,Gold,outside,neutral,50,0.018,right,-0.429,wrong,,
+2026-12-23T23:38:08Z,Nasdaq 100,outside,neutral,50,-0.093,right,-0.172,right,,
+2026-12-24T00:04:42Z,S&P 500,outside,neutral,50,-0.154,right,-0.074,right,,
+2026-12-24T00:15:26Z,S&P 500,outside,up,65,-0.066,wrong,0.03,right,,
+2026-12-24T01:07:18Z,S&P 500,outside,neutral,50,0.018,right,0.14,right,,
+2026-12-24T06:47:01Z,Gold,outside,up,60,-0.048,wrong,-0.215,wrong,,
+2026-12-24T07:10:25Z,Gold,outside,neutral,50,0.084,right,-0.089,right,,
+2026-12-24T07:52:50Z,Gold,outside,up,60,-0.083,wrong,-0.365,wrong,,
+2026-12-24T10:06:32Z,Nasdaq 100,outside,up,60,-0.005,flat,0.009,flat,,
+2026-12-24T10:30:36Z,Gold,outside,neutral,50,-0.067,right,-0.253,right,,
+2026-12-24T11:37:10Z,Nasdaq 100,outside,neutral,50,-0.095,right,0.424,wrong,,
+2026-12-24T14:31:01Z,Nasdaq 100,cash session,neutral,50,0.417,wrong,,,0.177,right
+2026-12-24T14:31:36Z,S&P 500,cash session,neutral,50,0.355,wrong,,,0.417,wrong
+2026-12-24T14:32:09Z,Gold,cash session,neutral,50,0.194,right,,,-0.142,right
+2026-12-24T15:07:34Z,S&P 500,cash session,up,65,0.024,flat,,,0.083,right
+2026-12-24T15:25:24Z,Gold,cash session,up,55,-0.355,wrong,,,-0.489,wrong
+2026-12-24T15:31:00Z,Gold,cash session,down,55,-0.144,right,,,-0.342,right
+2026-12-24T16:13:24Z,Nasdaq 100,cash session,up,62,-0.237,wrong,,,,
+2026-12-24T18:06:53Z,S&P 500,outside,up,65,-0.06,wrong,-0.038,wrong,,
+2026-12-24T18:11:30Z,Nasdaq 100,outside,up,62,0.041,right,0.123,right,,
+2026-12-24T18:12:14Z,Gold,outside,down,55,0.098,wrong,0.092,wrong,,
+2026-12-27T23:08:35Z,Nasdaq 100,outside,neutral,50,-0.242,right,-0.353,wrong,,
+2026-12-27T23:10:40Z,S&P 500,outside,neutral,50,-0.09,right,-0.075,right,,
+2026-12-27T23:11:57Z,Gold,outside,neutral,50,-0.32,right,-1.019,wrong,,
+2026-12-28T01:50:19Z,Nasdaq 100,outside,down,60,0.33,wrong,0.117,wrong,,
+2026-12-28T02:26:40Z,Nasdaq 100,outside,neutral,50,0.049,right,-0.074,right,,
+2026-12-28T03:15:39Z,Gold,outside,down,60,-0.001,flat,0.263,wrong,,
+2026-12-28T04:41:26Z,Gold,outside,neutral,50,-0.215,right,-0.256,right,,
+2026-12-28T05:03:18Z,Gold,outside,down,60,-0.22,right,-0.433,right,,
+2026-12-28T05:49:31Z,Gold,outside,neutral,50,0.121,right,-0.057,right,,
+2026-12-28T06:08:03Z,Gold,outside,down,60,-0.123,right,-0.123,right,,
+2026-12-28T07:12:55Z,S&P 500,outside,up,60,-0.012,flat,0.083,right,,
+2026-12-28T07:22:31Z,Nasdaq 100,outside,down,60,0.002,flat,0.197,wrong,,
+2026-12-28T07:43:46Z,S&P 500,outside,down,60,0.186,wrong,0.105,wrong,,
+2026-12-28T08:47:11Z,Nasdaq 100,outside,neutral,50,-0.139,right,-0.171,right,,
+2026-12-28T08:47:40Z,S&P 500,outside,neutral,50,-0.086,right,-0.198,right,,
+2026-12-28T08:48:12Z,Gold,outside,neutral,50,-0.051,right,-0.367,right,,
+2026-12-28T10:19:26Z,Gold,outside,down,60,-0.071,right,-0.054,right,,
+2026-12-28T11:59:55Z,Nasdaq 100,outside,down,60,0.15,wrong,0.153,wrong,,
+2026-12-28T12:53:34Z,Nasdaq 100,outside,neutral,50,0.2,right,0.247,right,,
+2026-12-28T14:02:02Z,Nasdaq 100,outside,down,60,-0.196,right,-0.102,right,,
+2026-12-28T14:02:45Z,Gold,outside,neutral,50,-0.013,right,-0.171,right,,
+2026-12-28T14:31:06Z,Nasdaq 100,cash session,down,60,0.164,wrong,0.254,wrong,0.488,wrong
+2026-12-28T14:31:39Z,S&P 500,cash session,neutral,50,0.092,right,0.207,right,0.269,right
+2026-12-28T14:32:16Z,Gold,cash session,neutral,55,0.194,right,0.018,right,0.135,right
+2026-12-28T14:37:10Z,Nasdaq 100,cash session,neutral,50,0.229,right,0.51,wrong,0.662,wrong
+2026-12-28T15:03:37Z,Gold,cash session,down,60,0.054,wrong,-0.157,right,-0.032,right
+2026-12-28T17:02:11Z,S&P 500,cash session,down,58,-0.02,flat,,,,
+2026-12-28T21:01:14Z,Nasdaq 100,outside,neutral,50,0.052,right,0.002,right,,
+2026-12-28T21:02:10Z,S&P 500,outside,down,58,0.003,flat,-0.117,right,,
+2026-12-28T21:02:50Z,Gold,outside,neutral,50,0.032,right,0.474,wrong,,
+2026-12-28T21:12:59Z,S&P 500,outside,neutral,50,-0.162,right,-0.186,wrong,,
+2026-12-29T09:06:43Z,Nasdaq 100,outside,down,60,-0.17,right,-0.124,right,,
+2026-12-29T09:50:43Z,Nasdaq 100,outside,neutral,50,0.056,right,0.002,right,,
+2026-12-29T09:54:47Z,Gold,outside,down,60,-0.37,right,-0.406,right,,
+2026-12-29T10:22:07Z,Gold,outside,neutral,50,-0.467,wrong,-0.475,wrong,,
+2026-12-29T10:50:30Z,Gold,outside,down,60,-0.021,flat,-0.48,right,,
+2026-12-29T11:21:41Z,Nasdaq 100,outside,down,60,0.002,flat,0.225,wrong,,
+2026-12-29T12:52:41Z,Nasdaq 100,outside,neutral,50,-0.027,right,0.045,right,,
+2026-12-29T13:53:48Z,Gold,outside,neutral,50,-0.377,right,-1.175,wrong,,
+2026-12-29T14:31:16Z,Nasdaq 100,cash session,neutral,50,0.117,right,-0.432,wrong,-0.443,wrong
+2026-12-29T14:31:49Z,S&P 500,cash session,neutral,50,-0.141,right,-0.414,wrong,-0.285,wrong
+2026-12-29T14:32:30Z,Gold,cash session,neutral,60,-0.687,wrong,-1.035,wrong,-1.222,wrong
+2026-12-29T15:02:20Z,Gold,cash session,down,65,-0.368,right,-0.801,right,-0.915,right
+2026-12-29T15:55:44Z,Nasdaq 100,cash session,down,65,-0.088,right,-0.543,right,-0.493,right
+2026-12-29T16:44:40Z,S&P 500,cash session,down,65,-0.099,right,-0.063,right,,
+2026-12-29T17:01:20Z,Nasdaq 100,cash session,neutral,50,-0.135,right,,,,
+2026-12-29T17:02:16Z,S&P 500,cash session,neutral,50,-0.083,right,,,,
+2026-12-29T18:32:34Z,Nasdaq 100,cash session,down,60,-0.139,right,,,,
+2026-12-29T18:33:16Z,S&P 500,cash session,down,65,-0.002,flat,,,,
+2026-12-29T21:01:28Z,Nasdaq 100,outside,down,60,-0.038,right,0.049,wrong,,
+2026-12-29T21:02:19Z,S&P 500,outside,neutral,50,-0.032,right,-0.006,right,,
+2026-12-29T21:02:59Z,Gold,outside,down,65,0.032,wrong,0.027,flat,,
+2026-12-29T21:12:30Z,Nasdaq 100,outside,neutral,50,-0.002,right,0.153,right,,
+2026-12-30T00:52:43Z,Gold,outside,neutral,50,0.159,right,0.179,right,,
+2026-12-30T01:14:37Z,Gold,outside,down,60,0.355,wrong,0.765,wrong,,
+2026-12-30T02:27:22Z,Gold,outside,neutral,50,-0.055,right,0.482,right,,
+2026-12-30T05:00:10Z,Gold,outside,down,60,0.302,wrong,-0.06,right,,
+2026-12-30T06:47:28Z,Gold,outside,neutral,50,-0.27,right,-0.511,right,,
+2026-12-30T06:58:47Z,Gold,outside,down,60,-0.195,right,-0.64,right,,
+2026-12-30T08:43:07Z,S&P 500,outside,down,60,0.052,wrong,0.154,wrong,,
+2026-12-30T10:13:44Z,S&P 500,outside,neutral,50,0.024,right,0.136,right,,
+2026-12-30T13:47:01Z,S&P 500,outside,down,60,-0.032,right,-0.845,right,,
+2026-12-30T14:30:04Z,Nasdaq 100,cash session,neutral,50,-0.174,right,-1.063,wrong,-0.98,wrong
+2026-12-30T14:30:56Z,S&P 500,cash session,neutral,50,-0.182,right,-0.907,wrong,-0.924,wrong
+2026-12-30T14:31:40Z,Gold,cash session,down,60,0.075,wrong,-0.574,right,-0.608,right
+2026-12-30T15:01:28Z,Gold,cash session,up,58,-0.492,wrong,-0.81,wrong,-0.97,wrong
+2026-12-30T15:31:58Z,Gold,cash session,neutral,50,-0.537,wrong,-0.458,wrong,-0.681,wrong
+2026-12-30T15:36:08Z,Nasdaq 100,cash session,down,65,-0.168,right,-1.021,right,-0.472,right
+2026-12-30T15:45:04Z,S&P 500,cash session,down,60,-0.185,right,-0.696,right,-0.464,right
+2026-12-30T16:13:50Z,Gold,cash session,down,60,-0.163,right,-0.208,right,,
+2026-12-30T18:29:25Z,S&P 500,cash session,neutral,50,-0.335,wrong,,,,
+2026-12-30T19:00:54Z,S&P 500,cash session,down,60,-0.098,right,,,,

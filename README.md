@@ -47,3 +47,7 @@ Please stay under 60 requests a minute.
 - The values of the two indices are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): credit JayuRyoushi. The code here is MIT.
 
 [Documentation](https://jayuryoushi.pro/api-docs?src=github-example) · [The public scorecard](https://jayuryoushi.pro/scorecard?src=github-example)
+
+## Open data
+
+[`open-record/`](open-record/): every graded JR market call since October 2026, misses included, as CSV files (CC BY 4.0; the code in this repository keeps its own license).
